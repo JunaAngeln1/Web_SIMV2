@@ -33,11 +33,11 @@ export default function Benefits() {
     <section
       data-section="beneficios"
       aria-label="Beneficios de los servicios SIM"
-      className="relative z-20 -mt-7 bg-transparent px-3 pb-7 sm:-mt-10 sm:px-6 lg:px-8"
+      className="page-gutter relative z-20 -mt-7 bg-transparent pb-7 sm:-mt-10"
     >
       <div
         data-purpose="beneficios-grid"
-        className="mx-auto grid min-h-[80px] w-[96%] max-w-[1360px] grid-cols-1 items-center overflow-hidden rounded-[24px] bg-gris-beneficios shadow-suave sm:grid-cols-2 sm:rounded-[36px] sm:px-2 xl:grid-cols-4"
+        className="mx-auto grid min-h-[80px] w-full max-w-[1360px] grid-cols-1 items-center overflow-hidden rounded-[24px] bg-gris-beneficios shadow-suave sm:grid-cols-2 sm:rounded-[36px] sm:px-2 xl:grid-cols-4"
       >
         {BENEFICIOS.map(({ id, title, description, Icon }, index) => (
           <div

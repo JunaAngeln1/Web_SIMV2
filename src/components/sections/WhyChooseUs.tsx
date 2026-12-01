@@ -13,7 +13,7 @@ export default function WhyChooseUs() {
     <section
       data-section="por-que-elegir-sim"
       aria-label="¿Por qué elegir SIM?"
-      className="bg-blanco px-4 py-5 sm:px-6 lg:px-8"
+      className="page-gutter bg-blanco py-5"
     >
       <div
         data-purpose="argumentos-grid"

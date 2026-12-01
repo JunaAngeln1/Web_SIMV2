@@ -50,7 +50,7 @@ export default function FAQBanner() {
       aria-label="Preguntas frecuentes y banner promocional"
       className="relative overflow-hidden bg-blanco py-12 sm:py-16 lg:py-20"
     >
-      <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-8">
+      <div className="page-gutter mx-auto max-w-[1360px]">
         <div
           data-purpose="faq-banner-grid"
           className="flex flex-col gap-8 lg:flex-row lg:items-start lg:gap-24"

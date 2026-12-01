@@ -24,7 +24,7 @@ export default function Allies() {
     <section
       data-section="red-atencion"
       aria-label="Nuestra red de atención"
-      className="bg-blanco px-4 py-8 sm:px-6 lg:px-8"
+      className="page-gutter bg-blanco py-8"
     >
       <div
         data-purpose="red-atencion-content"
@@ -36,8 +36,8 @@ export default function Allies() {
             Nuestra red de atención
           </h2>
           <p className="mt-2 text-[13px] leading-[1.5] text-texto-principal sm:text-sm">
-            Contamos con IPS veterinarias aliadas en Bogotá, Soacha, Chía, Funza, Mosquera, Madrid y
-            Facatativá.
+            Contamos con IPS veterinarias aliadas en las principales ciudades del país, entre ellas
+            Bogotá, Cali, Medellín, Manizales, Armenia, Valledupar, Barranquilla e Ibagué.
           </p>
           <button
             type="button"

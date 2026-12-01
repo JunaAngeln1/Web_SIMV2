@@ -121,7 +121,7 @@ export default function Hero() {
             />
 
             {/* Contenido: texto y botones (sobre el lado claro del overlay) */}
-            <div className="w-full px-4 sm:px-6 lg:px-8 relative z-20">
+            <div className="page-gutter relative w-full z-20">
               <div className="mx-auto grid h-full max-w-[1360px] items-center gap-10 py-16 sm:gap-12 sm:py-20 lg:grid-cols-2 lg:gap-16">
                 <div data-purpose="hero-text" className="relative">
                   <h1

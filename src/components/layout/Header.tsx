@@ -57,7 +57,7 @@ export default function Header() {
       role="banner"
       className="w-full fixed top-0 z-40 bg-blanco shadow-[0_1px_2px_rgba(7,52,91,0.06)]"
     >
-      <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-8">
+      <div className="page-gutter mx-auto max-w-[1360px]">
         <div className="flex h-[80px] items-center justify-between gap-3">
           {/* Logo */}
           <NavLink
@@ -129,7 +129,7 @@ export default function Header() {
           aria-label="Navegación principal móvil"
           className="md:hidden absolute inset-x-0 top-full bg-blanco border-t border-borde-suave shadow-medio"
         >
-          <ul className="mx-auto max-w-[1360px] px-4 sm:px-6 py-3 flex flex-col">
+          <ul className="page-gutter mx-auto flex max-w-[1360px] flex-col py-3">
             {NAV_ITEMS.map((item) => (
               <li key={item.href}>
                 <NavLink

@@ -64,7 +64,7 @@ export default function FeaturedNewsCarousel({ items = news }: Props) {
       aria-label="Noticias destacadas"
       className="bg-transparent py-16 sm:py-24"
     >
-      <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-8">
+      <div className="page-gutter mx-auto max-w-[1360px]">
         <div
           className="group relative rounded-[16px] overflow-hidden shadow-suave border border-borde-suave"
           onMouseEnter={() => (hoverPausedRef.current = true)}

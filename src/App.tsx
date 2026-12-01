@@ -8,6 +8,7 @@ import NoticiaDetalle from '@/pages/NoticiaDetalle'
 import { noticiaDetalleLoader } from '@/pages/noticiaDetalleLoader'
 import Contacto from '@/pages/Contacto'
 import Cobertura from '@/pages/Cobertura'
+import TratamientoDatos from '@/pages/TratamientoDatos'
 import SiteLayout from '@/components/layout/SiteLayout'
 
 const router = createBrowserRouter([
@@ -21,6 +22,7 @@ const router = createBrowserRouter([
       { path: 'noticias/:slug', element: <NoticiaDetalle />, loader: noticiaDetalleLoader },
       { path: 'contacto', element: <Contacto /> },
       { path: 'cobertura', element: <Cobertura /> },
+      { path: 'tratamiento-datos', element: <TratamientoDatos /> },
     ],
   },
 ])

@@ -12,13 +12,13 @@ const SIM_LINKS = [
 const HELP_LINKS = [
   { label: 'Preguntas frecuentes', to: '/#preguntas-frecuentes' },
   { label: 'Términos y condiciones', to: '/terminos', pending: true },
-  { label: 'Política de tratamiento de datos', to: '/tratamiento-datos', pending: true },
+  { label: 'Política de tratamiento de datos', to: '/tratamiento-datos' },
 ]
 
 const CONTACT_CHANNELS = [
-  { label: 'WhatsApp', Icon: MessageCircle },
-  { label: 'Emergencias 24/7', Icon: PhoneCall },
-  { label: 'Correo electrónico', Icon: Mail },
+  { label: 'WhatsApp', value: '+57 302 238 6320', href: 'https://wa.me/573022386320', Icon: MessageCircle },
+  { label: 'Emergencias 24/7', value: '302 238 6320', href: 'tel:+573022386320', Icon: PhoneCall },
+  { label: 'Correo electrónico', value: 'servicioalcliente@epssim.co', href: 'mailto:servicioalcliente@epssim.co', Icon: Mail },
 ]
 
 function FooterLink({
@@ -46,7 +46,7 @@ export default function Footer() {
     <footer
       data-section="footer"
       role="contentinfo"
-      className="mt-auto rounded-t-[24px] bg-azul-footer px-4 pb-4 pt-5 text-white sm:rounded-t-[35px] sm:px-8 sm:pb-3 sm:pt-6 lg:px-10 lg:pb-2.5 lg:pt-5"
+      className="page-gutter mt-auto rounded-t-[24px] bg-azul-footer pb-4 pt-5 text-white sm:rounded-t-[35px] sm:pb-3 sm:pt-6 lg:pb-2.5 lg:pt-5"
     >
       <div className="mx-auto max-w-[1360px]">
         <div className="grid grid-cols-2 gap-x-4 gap-y-5 sm:gap-x-6 sm:gap-y-6 lg:grid-cols-3 xl:min-h-[88px] xl:grid-cols-[22%_15%_18%_27%_18%] xl:items-center xl:gap-x-0">
@@ -94,18 +94,17 @@ export default function Footer() {
             <span className="absolute -right-px top-1/2 hidden h-[70px] w-px -translate-y-1/2 bg-white/25 xl:block" aria-hidden="true" />
           </nav>
 
-          {/* Columna 4: Canales oficiales pendientes de confirmación */}
+          {/* Columna 4: Canales oficiales de contacto */}
           <div data-purpose="footer-contacto" className="relative min-w-0 xl:px-5">
             <h2 className="mb-2 text-xs font-bold leading-none">Contáctanos</h2>
             <ul className="space-y-1">
-              {CONTACT_CHANNELS.map(({ label, Icon }) => (
-                <li
-                  key={label}
-                  data-pending="true"
-                  className="flex min-w-0 items-start gap-2 text-[11px] leading-tight text-white/90"
-                >
+              {CONTACT_CHANNELS.map(({ label, value, href, Icon }) => (
+                <li key={label} className="flex min-w-0 items-start gap-2 text-[11px] leading-tight text-white/90">
                   <Icon className="mt-px h-3.5 w-3.5 shrink-0" strokeWidth={1.7} aria-hidden="true" />
-                  <span className="min-w-0 break-words">{label} <span className="text-white/65">— pendiente de SIM</span></span>
+                  <a href={href} target={href.startsWith('https://') ? '_blank' : undefined} rel={href.startsWith('https://') ? 'noreferrer' : undefined} className="min-w-0 break-words hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80">
+                    <span className="block">{label}</span>
+                    <span>{value}</span>
+                  </a>
                 </li>
               ))}
             </ul>

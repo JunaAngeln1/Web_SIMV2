@@ -17,7 +17,7 @@ export default function PetManager() {
     <section
       data-section="pet-manager"
       aria-label="Acompañamiento Personal Pet Manager"
-      className="bg-blanco px-4 py-10 sm:px-6 sm:py-12 lg:px-8"
+      className="page-gutter bg-blanco py-10 sm:py-12"
     >
       <div
         data-purpose="pet-manager-content"

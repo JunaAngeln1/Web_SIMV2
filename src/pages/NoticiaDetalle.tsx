@@ -52,7 +52,7 @@ export default function NoticiaDetalle() {
       </PageHero>
 
       <div className="relative">
-        <article className="relative mx-auto max-w-[768px] px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10">
+        <article className="page-gutter relative mx-auto max-w-[768px] pt-8 sm:pt-10">
           {/* Imagen destacada */}
           <div className="relative mb-6 h-56 overflow-hidden rounded-[16px] shadow-medio sm:mb-8 sm:h-80 lg:h-96">
             <img
