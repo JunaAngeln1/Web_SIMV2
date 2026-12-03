@@ -7,6 +7,7 @@
  */
 
 import { ArrowRight, Check } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import Container from '@/components/layout/Container'
 import Header from '@/components/layout/Header'
 import PageHero from '@/components/ui/PageHero'
@@ -149,6 +150,7 @@ function PlanCard({ plan, delay }: { plan: (typeof plans)[number]; delay: number
           <p className="mt-5 mb-0 border-t border-borde-suave pt-4 text-xs leading-relaxed text-gris-azulado">
             Consulta el PDF adjunto para conocer el detalle completo y las condiciones del plan.
             {plan.id !== 'elite' && <span> *Aplican términos y condiciones.</span>}
+            {' '}<Link to={`/terminos#plan-${plan.id}`} className="mt-2 inline-block font-semibold text-azul-petroleo underline underline-offset-2">Ver condiciones de {plan.name}</Link>
           </p>
         </div>
       </article>

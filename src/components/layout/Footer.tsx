@@ -11,7 +11,7 @@ const SIM_LINKS = [
 
 const HELP_LINKS = [
   { label: 'Preguntas frecuentes', to: '/#preguntas-frecuentes' },
-  { label: 'Términos y condiciones', to: '/terminos', pending: true },
+  { label: 'Términos y condiciones', to: '/terminos' },
   { label: 'Política de tratamiento de datos', to: '/tratamiento-datos' },
 ]
 

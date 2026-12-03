@@ -9,7 +9,7 @@ const sections = [
     content: (
       <>
         <p>
-          El responsable del tratamiento es <strong data-pending="true">[PENDIENTE_SIM: razón social completa]</strong>,
+          El responsable del tratamiento es <strong>Grupo SIM PET S.A.S.</strong>,
           identificado con NIT <strong data-pending="true">[PENDIENTE_SIM: NIT]</strong>, con domicilio en{' '}
           <strong data-pending="true">[PENDIENTE_SIM: dirección y ciudad]</strong>.
         </p>

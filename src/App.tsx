@@ -9,6 +9,7 @@ import { noticiaDetalleLoader } from '@/pages/noticiaDetalleLoader'
 import Contacto from '@/pages/Contacto'
 import Cobertura from '@/pages/Cobertura'
 import TratamientoDatos from '@/pages/TratamientoDatos'
+import Terminos from '@/pages/Terminos'
 import SiteLayout from '@/components/layout/SiteLayout'
 
 const router = createBrowserRouter([
@@ -23,6 +24,7 @@ const router = createBrowserRouter([
       { path: 'contacto', element: <Contacto /> },
       { path: 'cobertura', element: <Cobertura /> },
       { path: 'tratamiento-datos', element: <TratamientoDatos /> },
+      { path: 'terminos', element: <Terminos /> },
     ],
   },
 ])
