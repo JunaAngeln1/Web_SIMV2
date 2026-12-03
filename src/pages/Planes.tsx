@@ -42,11 +42,11 @@ const PLAN_COLORS: Record<
   },
 }
 
-/** PDF oficial de cada plan (el de Premium se llama super-premium.pdf). */
+/** Infografías oficiales descargables de cada plan. */
 const PLAN_PDF: Record<(typeof plans)[number]['id'], string> = {
-  elite: '/pdfs/elite.pdf',
-  plus: '/pdfs/plus.pdf',
-  premium: '/pdfs/super-premium.pdf',
+  elite: '/pdfs/Infografia_plan_elite.pdf',
+  plus: '/pdfs/Infografia_plan_plus.pdf',
+  premium: '/pdfs/Infografia_plan_premiun.pdf',
 }
 
 /** Síntesis breve de los diferenciadores aprobados en los datos de cada plan. */
