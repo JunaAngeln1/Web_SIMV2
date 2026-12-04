@@ -54,7 +54,7 @@ export default function Footer() {
           <div data-purpose="footer-brand" className="relative col-span-2 flex min-w-0 items-center gap-3 lg:col-span-1 xl:col-span-1 xl:pr-5">
             <Link to="/" aria-label="S.I.M. — Inicio" className="shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80">
               <img
-                src="/assets/sim-logo.svg"
+                src="/assets/brand/sim-logo.svg"
                 alt=""
                 className="h-10 w-10 brightness-0 invert"
               />

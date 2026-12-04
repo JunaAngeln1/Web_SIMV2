@@ -9,7 +9,6 @@ vive aqui como datos tipados.
 | ----------- | ------------------------------------------------------------ |
 | `plans.ts`  | Tres planes: Élite, Plus y Premium con precio, descripción, beneficios y descuentos aprobados por SIM. Fuente única de verdad que consumen el inicio y `/planes`. |
 | `news.ts`   | Noticias y consejos (carrusel destacado + listado). Contenido de ejemplo claramente identificable hasta que SIM apruebe las publicaciones oficiales. |
-| `promos.ts` | Promoción del popup de entrada (`PromoModal`), marcada `PENDIENTE_SIM`. |
 
 ## Regla critica: no inventar
 
@@ -27,8 +26,8 @@ Mientras no exista dato aprobado:
 
 - Exportar `const` tipados con `as const` o interfaces explicitas.
 - Los beneficios de cada plan en `plans.ts` salen de los PDF oficiales en
-  `public/pdfs/`; no se redactan ni resumen de forma que alteren su alcance.
-- Los iconos de beneficios usan los nombres de archivo de `public/assets/icons/`:
+  `public/assets/pages/planes/documentos/`; no se redactan ni resumen de forma
+  que alteren su alcance.
+- Los iconos oficiales de beneficios se guardan en `public/assets/icons/benefits/`:
   `allies.svg`, `veterinary-care.svg`, `pet-plans.svg`, `support.svg`.
-- Los datos de `news.ts` y `promos.ts` se muestran en la sección de noticias y en
-  el popup de entrada, respectivamente.
+- Los datos de `news.ts` se muestran en la sección de noticias.

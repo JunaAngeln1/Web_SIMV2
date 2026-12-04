@@ -67,7 +67,7 @@ export default function Header() {
             className="flex items-center gap-2 shrink-0"
           >
             <img
-              src="/assets/sim-logo.svg"
+              src="/assets/brand/sim-logo.svg"
               alt="S.I.M. — Servicios Integrales para Mascotas"
               className="h-[40px] w-auto"
             />

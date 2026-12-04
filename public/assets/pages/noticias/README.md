@@ -1,4 +1,4 @@
-# `public/assets/images/news/` — Imagenes de noticias
+# `public/assets/pages/noticias/` — Imágenes de noticias
 
 ## Que va aqui
 

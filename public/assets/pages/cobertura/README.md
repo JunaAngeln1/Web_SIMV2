@@ -11,5 +11,5 @@ Commons bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/
 - Los marcadores superpuestos en la interfaz son puntos visuales aproximados de
   la red; no indican domicilios exactos ni cobertura adicional confirmada.
 
-La fuente SVG original descargada se conserva en
-`assets-original/external/colombia-departments-source.svg`.
+La fuente SVG original descargada se conserva en el archivo privado
+`assets-private/pages/cobertura/colombia-departments-source.svg`.

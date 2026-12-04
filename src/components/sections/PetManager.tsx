@@ -29,7 +29,7 @@ export default function PetManager() {
           className="relative aspect-[8/3] max-h-[180px] min-h-[118px] overflow-hidden bg-blanco md:aspect-auto md:h-[190px]"
         >
           <img
-            src="/assets/images/hero-banners/Asesora-veterinaria-con-huellas-pastel.webp"
+            src="/assets/pages/inicio/banner/asesora-veterinaria.webp"
             alt="Asesora de SIM con auriculares, atendiendo frente a su computador"
             data-purpose="pm-foto-asesora"
             className="absolute inset-0 h-full w-full object-contain object-left"

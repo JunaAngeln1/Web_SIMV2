@@ -44,9 +44,9 @@ const PLAN_COLORS: Record<
 
 /** Infografías oficiales descargables de cada plan. */
 const PLAN_PDF: Record<(typeof plans)[number]['id'], string> = {
-  elite: '/pdfs/Infografia_plan_elite.pdf',
-  plus: '/pdfs/Infografia_plan_plus.pdf',
-  premium: '/pdfs/Infografia_plan_premiun.pdf',
+  elite: '/assets/pages/planes/documentos/infografia-elite.pdf',
+  plus: '/assets/pages/planes/documentos/infografia-plus.pdf',
+  premium: '/assets/pages/planes/documentos/infografia-premium.pdf',
 }
 
 /** Síntesis breve de los diferenciadores aprobados en los datos de cada plan. */
@@ -127,11 +127,11 @@ function PlanCard({ plan, delay }: { plan: (typeof plans)[number]; delay: number
             <a
               data-purpose="cta-conocer-plan"
               href={PLAN_PDF[plan.id]}
-              target="_blank"
-              rel="noopener noreferrer"
+              download
+              aria-label={`Descargar infografía del Plan ${plan.name} en PDF`}
               className={`group/cta mt-3 inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-full px-3 text-xs font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-petroleo focus-visible:ring-offset-2 sm:text-sm ${colors.boton}`}
             >
-              Ver plan completo (PDF)
+              Descargar infografía (PDF)
               <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-1" aria-hidden="true" />
             </a>
           </div>
@@ -148,7 +148,7 @@ function PlanCard({ plan, delay }: { plan: (typeof plans)[number]; delay: number
             ))}
           </ul>
           <p className="mt-5 mb-0 border-t border-borde-suave pt-4 text-xs leading-relaxed text-gris-azulado">
-            Consulta el PDF adjunto para conocer el detalle completo y las condiciones del plan.
+            Descarga la infografía del plan para consultar sus beneficios destacados. Revisa los términos y condiciones para conocer el detalle contractual.
             {plan.id !== 'elite' && <span> *Aplican términos y condiciones.</span>}
             {' '}<Link to={`/terminos#plan-${plan.id}`} className="mt-2 inline-block font-semibold text-azul-petroleo underline underline-offset-2">Ver condiciones de {plan.name}</Link>
           </p>

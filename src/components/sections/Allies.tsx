@@ -55,7 +55,7 @@ export default function Allies() {
         <div data-purpose="red-mapa" className="flex justify-center py-2 md:px-2">
           <div className="relative h-[150px] w-[124px] sm:h-[180px] sm:w-[145px] md:h-[148px] md:w-full">
             <img
-              src="/assets/images/maps/colombia-departments.svg"
+              src="/assets/pages/cobertura/colombia-departments.svg"
               alt="Mapa de Colombia con divisiones departamentales"
               className="h-full w-full object-contain"
               loading="lazy"
@@ -94,7 +94,7 @@ export default function Allies() {
           className="relative h-[160px] overflow-hidden rounded-[20px] bg-azul-niebla sm:h-[190px] md:h-[150px] md:pl-5 lg:pl-7"
         >
           <img
-            src="/assets/images/hero-banners/Asesora-veterinaria-con-huellas-pastel.webp"
+            src="/assets/pages/inicio/banner/asesora-veterinaria.webp"
             alt="Asesora de SIM atendiendo una consulta; fotografía de veterinaria con perro pendiente"
             data-purpose="red-foto-veterinaria"
             className="h-full w-full object-cover object-left"

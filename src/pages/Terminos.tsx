@@ -7,9 +7,9 @@ import PageHero from '@/components/ui/PageHero'
 import { duties, rights, termsPlans, type TermItem, type TermPlan } from '@/data/terms'
 
 const planDocuments = [
-  { label: 'Contrato completo Plan Élite', id: 'elite', href: '/pdfs/contrato_plan_elite_12docx.pdf' },
-  { label: 'Contrato completo Plan Plus', id: 'plus', href: '/pdfs/contrato_plan_plus_12docx.pdf' },
-  { label: 'Contrato completo Plan Premium', id: 'premium', href: '/pdfs/contrato_plan_premium_12docx.pdf' },
+  { label: 'Contrato completo Plan Élite', id: 'elite', href: '/assets/pages/planes/documentos/contrato-elite.pdf' },
+  { label: 'Contrato completo Plan Plus', id: 'plus', href: '/assets/pages/planes/documentos/contrato-plus.pdf' },
+  { label: 'Contrato completo Plan Premium', id: 'premium', href: '/assets/pages/planes/documentos/contrato-premium.pdf' },
   { label: 'Anexo POS vigente', id: 'pos' },
 ]
 

@@ -1,5 +1,5 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
-import PromoModal from '@/components/ui/PromoModal'
+import UrgencyPosterModal from '@/components/ui/UrgencyPosterModal'
 import Inicio from '@/pages/Inicio'
 import Planes from '@/pages/Planes'
 import Nosotros from '@/pages/Nosotros'
@@ -33,7 +33,7 @@ export default function App() {
   return (
     <>
       <RouterProvider router={router} />
-      <PromoModal />
+      <UrgencyPosterModal />
     </>
   )
 }

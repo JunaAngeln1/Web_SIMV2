@@ -12,7 +12,7 @@ Componentes sin contenido de negocio. Se reutilizan en todas las secciones.
 | `PlanCard.tsx`       | Tarjeta de plan de dos columnas (foto + informacion) usada en el inicio    |
 | `NewsCard.tsx`       | Tarjeta de noticia con imagen, categoria, titulo, fecha y enlace "Leer más" |
 | `PageHero.tsx`       | Encabezado de pagina interna con titulo/subtitulo (sin decoracion de fondo)|
-| `PromoModal.tsx`     | Modal de promocion de entrada (una vez por dia, trampa de foco, Escape)    |
+| `UrgencyPosterModal.tsx` | Cartel inicial de urgencias (una vez por día, foco accesible y Escape) |
 
 ## Especificaciones clave (según Guía de Diseño §5)
 

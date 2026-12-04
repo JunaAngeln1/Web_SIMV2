@@ -48,7 +48,7 @@ export default function FAQBanner() {
       data-section="faq-banner"
       id="preguntas-frecuentes"
       aria-label="Preguntas frecuentes y banner promocional"
-      className="relative overflow-hidden bg-blanco py-12 sm:py-16 lg:py-20"
+      className="relative overflow-hidden bg-blanco py-10 sm:py-12 lg:py-16"
     >
       <div className="page-gutter mx-auto max-w-[1360px]">
         <div
@@ -126,13 +126,13 @@ export default function FAQBanner() {
           >
             <div
               data-purpose="banner-image"
-              className="relative h-[290px] w-full overflow-hidden rounded-[20px] shadow-medio sm:h-[400px] lg:h-[480px]"
+              className="relative aspect-[16/9] w-full overflow-hidden rounded-[20px] shadow-medio"
             >
               {/* Degradado oscuro sobre el lado izquierdo para legibilidad */}
               <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-azul-oscuro/70 via-azul-oscuro/30 to-transparent pointer-events-none" />
               <img
-                src="/assets/images/hero-banners/Banner Familia.webp"
-                alt="Mujer sonriendo abrazando a su perro en entorno natural"
+                src="/assets/pages/inicio/banner/perro-montana-bernes.webp"
+                alt="Perro de montaña bernés sobre fondo azul"
                 data-purpose="banner-photo"
                 className="w-full h-full object-cover object-center"
               />

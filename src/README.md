@@ -6,8 +6,8 @@ Raiz del codigo de la web de S.I.M. (Servicios Integrales para Mascotas).
 
 | Carpeta       | Responsabilidad                                        |
 | ------------- | ------------------------------------------------------ |
-| `styles/`     | Tokens de diseño y estilos globales                    |
-| `data/`       | Contenido editable (planes, noticias, promos)          |
+| `styles/`     | Tokens, fuentes y estilos globales                     |
+| `data/`       | Contenido editable (planes, noticias, términos)        |
 | `hooks/`      | Logica reutilizable de React                           |
 | `lib/`        | Utilidades puras sin React                             |
 | `components/` | Componentes de interfaz                                |
@@ -16,7 +16,8 @@ Raiz del codigo de la web de S.I.M. (Servicios Integrales para Mascotas).
 ## Que NO va aqui
 
 - Nada de logica de negocio suelta: va en `data/`, `hooks/` o `lib/`.
-- Nada de assets binarios: van en `public/assets/`.
+- Nada de assets binarios públicos: van en `public/assets/pages/`, `brand/` o
+  `icons/`. Los originales no desplegables se conservan en `assets-private/`.
 - Nada de configuracion de build: esta en la raiz (`vite.config.ts`, `tsconfig.*.json`).
 
 ## Convenciones

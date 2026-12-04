@@ -25,10 +25,8 @@
 - Cada pagina define su `title` y `description` para SEO.
 - El formulario de contacto se implementara con validacion `zod` y envio a
   `VITE_FORM_ENDPOINT` cuando SIM apruebe los canales; hoy es contenido pendiente.
-- Las infografías de planes viven en `public/pdfs/` (`Infografia_plan_elite.pdf`,
-  `Infografia_plan_plus.pdf` y `Infografia_plan_premiun.pdf`). Los contratos
-  originales viven allí como `contrato_plan_elite_12docx.pdf`,
-  `contrato_plan_plus_12docx.pdf` y `contrato_plan_premium_12docx.pdf`.
+- Las infografías y contratos de planes viven en
+  `public/assets/pages/planes/documentos/`.
 - Cobertura usa `clinicas_sim.json`. El mapa requiere `VITE_GOOGLE_MAPS_API_KEY`
   restringida por dominio/API; el geocodificador inicial está separado en
   `scripts/geocode-clinics.mjs` y requiere confirmación explícita de facturación.

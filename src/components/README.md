@@ -14,7 +14,7 @@
 - Los componentes de ruta van en `src/pages/`.
 - El contenido (textos, precios, aliados, noticias) va en `src/data/`.
 - Evitar acceso a `localStorage` / `window` salvo que este justificado (p. ej.
-  `PromoModal` limita su frecuencia con `localStorage`, y los carruseles usan
+  `UrgencyPosterModal` limita su frecuencia con `localStorage`, y los carruseles usan
   temporizadores de `window` que se limpian al desmontar).
 
 ## Convenciones

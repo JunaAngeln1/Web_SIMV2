@@ -8,36 +8,42 @@ con el detalle de su contenido; esta es la vista general.
 | Ruta             | Contenido                                                        |
 | ---------------- | ---------------------------------------------------------------- |
 | `src/`           | Codigo fuente de la aplicacion                                   |
-| `public/assets/` | Assets oficiales de S.I.M. (logo, banners, iconos, fotos)        |
+| `public/assets/` | Assets públicos organizados por marca, página e iconos              |
+| `assets-private/`| Originales editables no desplegados, organizados por página         |
 | `Agentes/`       | Skills del sistema S.I.M. (especificacion, arquitectura, diseno) |
 
 ## `src/`
 
 | Ruta                       | Que va ahi                                                                              | Skill que la gobierna   |
 | -------------------------- | --------------------------------------------------------------------------------------- | ----------------------- |
-| `src/styles/`              | `tokens.css` (fuente de verdad del color, tipografia, radios y sombras) y `globals.css` | `sim-diseno`            |
-| `src/data/`                | Contenido editable: `plans`, `news`, `promos`                                           | `sim-arquitectura`      |
+| `src/styles/`              | `tokens.css`, `fonts.css` (Fontsource) y `globals.css`                                 | `sim-diseno`            |
+| `src/data/`                | Contenido editable: `plans`, `news`, términos contractuales                              | `sim-arquitectura`      |
 | `src/hooks/`               | `useInView` (entrada escalonada con IntersectionObserver)                               | `sim-diseno`            |
 | `src/lib/`                 | Utilidades puras: formateo, validacion (zod), ayudas diversas                           | `sim-especificacion`    |
 | `src/components/layout/`   | `Header`, `Footer`, `Container`, `SiteLayout` (Footer global compartido en todas las rutas) | `sim-arquitectura` |
 | `src/components/hero/`     | `Hero` (carrusel de banners)                                                            | `sim-diseno`            |
-| `src/components/ui/`       | `Button`, `Card`, `SectionHeading`, `NewsCard`, `PageHero`, `PlanCard`, `PromoModal` | `sim-diseno` |
+| `src/components/ui/`       | `Button`, `Card`, `SectionHeading`, `NewsCard`, `PageHero`, `PlanCard`, `UrgencyPosterModal` | `sim-diseno` |
 | `src/components/sections/` | `Benefits`, `PlansSummary`, `PetManager`, `Allies`, `WhyChooseUs`, `FAQBanner`, `FeaturedNewsCarousel` | `sim-arquitectura` |
 | `src/pages/`               | `Inicio`, `Planes`, `Nosotros`, `Noticias`, `NoticiaDetalle`, `Contacto`, `Cobertura`   | `sim-arquitectura`      |
 
-## `public/assets/`
+## Assets públicos y fuentes privadas
 
-| Ruta                         | Que va ahi                                 |
-| ---------------------------- | ------------------------------------------ |
-| `public/assets/`             | Logo oficial, favicons, fondos decorativos |
-| `public/assets/icons/`       | 4 badges SVG oficiales de los beneficios   |
-| `public/assets/images/hero-banners/` | Banners del hero (Animales, Familia) |
-| `public/assets/images/plans/`| Recortes de mascota por plan               |
-| `public/assets/images/about/`| Fotografias de Nosotros                    |
-| `public/assets/images/news/` | Placeholders 16:9 SVG de las noticias      |
-| `public/pdfs/`               | PDF oficiales de cada plan                 |
-| `assets-original/`           | Material entregado por SIM (no desplegado) |
-| `scripts/`                   | Pipeline de optimizacion de assets         |
+| Ruta | Qué contiene |
+| --- | --- |
+| `public/assets/brand/` | Logo S.I.M. y favicons. |
+| `public/assets/icons/benefits/` | Badges SVG oficiales de beneficios. |
+| `public/assets/pages/inicio/banner/` | Slides del hero, asesora, foto de FAQ y cartel de urgencias. |
+| `public/assets/pages/planes/mascotas/` | Imágenes de las tarjetas de planes. |
+| `public/assets/pages/planes/documentos/` | Infografías y contratos PDF de los planes. |
+| `public/assets/pages/nosotros/` | Fotografías derivadas para Nosotros. |
+| `public/assets/pages/noticias/` | Imágenes placeholder de noticias. |
+| `public/assets/pages/cobertura/` | Mapa de Colombia y atribución/licencia. |
+| `assets-private/brand/`, `icons/`, `pages/` | Originales editables; no se sirven en la web. El optimizador los usa para generar derivados. |
+| `src/styles/fonts.css` | Importaciones de Manrope y Poppins desde Fontsource. |
+| `scripts/optimize-assets.mjs` | Pipeline de optimización desde `assets-private/` hacia `public/assets/`. |
+
+`dist/` es una salida generada por Vite. No se editan ni se guardan fuentes allí;
+las rutas del código apuntan a `public/assets/` y el build copia los recursos.
 
 ## Composicion de Inicio
 

@@ -9,9 +9,8 @@ import App from './App'
  * 3. Fuentes autoalojadas vía Fontsource
  */
 import './styles/tokens.css'
+import './styles/fonts.css'
 import './styles/globals.css'
-import '@fontsource/poppins'
-import '@fontsource-variable/manrope'
 
 const container = document.getElementById('root')
 

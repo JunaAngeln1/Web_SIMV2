@@ -156,7 +156,7 @@ export default function Cobertura() {
       <Container>
         <header className="py-7 sm:py-10">
           <div className="flex items-start gap-4">
-            <img src="/assets/sim-logo.svg" alt="S.I.M." className="mt-1 h-10 w-10 shrink-0 sm:h-12 sm:w-12" />
+            <img src="/assets/brand/sim-logo.svg" alt="S.I.M." className="mt-1 h-10 w-10 shrink-0 sm:h-12 sm:w-12" />
             <div>
               <h1 className="font-titulos text-[30px] font-bold leading-tight text-azul-petroleo sm:text-[44px]">
                 Cobertura de <span className="text-verde-interactivo">S.I.M.</span>

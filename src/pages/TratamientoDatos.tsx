@@ -62,12 +62,11 @@ const sections = [
           prestar el servicio del mapa, de acuerdo con sus términos y políticas: <span data-pending="true">[PENDIENTE_SIM: agregar enlaces oficiales y confirmar configuración]</span>.
         </p>
 
-        <h3 className="mb-2 mt-5 font-titulos text-base font-semibold text-azul-petroleo">Almacenamiento local de la promoción</h3>
+        <h3 className="mb-2 mt-5 font-titulos text-base font-semibold text-azul-petroleo">Almacenamiento local del aviso de urgencias</h3>
         <p>
-          El sitio usa el almacenamiento local del navegador para recordar la fecha en que se cerró el mensaje
-          promocional y evitar mostrarlo repetidamente durante el mismo día. La clave técnica utilizada es{' '}
-          <code className="break-all rounded bg-gris-claro px-1.5 py-0.5 text-xs">sim-promo-ultima-visualizacion</code>.
-          EPS SIM debe confirmar si esta función y la promoción se mantendrán activas en producción.
+          El sitio usa el almacenamiento local del navegador para recordar la fecha en que se cerró el cartel
+          informativo de urgencias y evitar mostrarlo repetidamente durante el mismo día. La clave técnica utilizada es{' '}
+          <code className="break-all rounded bg-gris-claro px-1.5 py-0.5 text-xs">sim-cartel-urgencias-ultima-visualizacion</code>.
         </p>
 
         <h3 className="mb-2 mt-5 font-titulos text-base font-semibold text-azul-petroleo">Datos técnicos de navegación</h3>

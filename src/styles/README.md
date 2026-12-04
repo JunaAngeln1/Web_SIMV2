@@ -4,6 +4,8 @@
 
 - `tokens.css` — **fuente de verdad** del sistema visual. Define las custom
   properties CSS y las reexpone en `@theme` de Tailwind v4.
+- `fonts.css` — Importa las familias autoalojadas desde Fontsource: Poppins y
+  Manrope. Mantener las importaciones de tipografías centralizadas aquí.
 - `globals.css` — reset, tipografia base, `:focus-visible`, soporte de
   `prefers-reduced-motion`, utilidades de layout compartidas.
 
@@ -46,12 +48,13 @@ el equilibrio visual.
 
 ## Tipografia
 
-La captura utiliza una tipografía sans-serif moderna, de apariencia geométrica y
-legible. Alternativas recomendadas:
+El proyecto instala y utiliza dos familias mediante Fontsource:
 
 - **Poppins**: títulos y encabezados.
-- **Inter**: párrafos, navegación y textos de interfaz.
-- **Nunito Sans**: textos secundarios con un tono cercano.
+- **Manrope**: párrafos, navegación y textos de interfaz.
+
+Las importaciones viven en `src/styles/fonts.css`; no se mantienen copias de
+fuentes binarias en `public/assets/`.
 
 ### Jerarquía orientativa de tamaños
 

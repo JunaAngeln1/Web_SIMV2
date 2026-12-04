@@ -1,15 +1,17 @@
-# `public/assets/icons/` — Iconografia oficial
+# `public/assets/icons/benefits/` — Iconografía oficial de beneficios
 
-Los cuatro iconos/badge de la ruleta de beneficios, entregados por SIM.
+Los cuatro badges oficiales de beneficios, entregados por SIM. Se conservan para
+las secciones de beneficios que los utilicen; la iconografía de interfaz actual
+se sirve desde Lucide React.
 
 ## Archivos finales (desplegados)
 
 | Archivo               | Icono             | Tamano | Estado                           |
 | --------------------- | ----------------- | ------ | -------------------------------- |
-| `allies.svg`          | Aprieto de manos  | 5.4 KB | Limpio (metadata C2PA eliminada) |
-| `veterinary-care.svg` | Estetoscopio      | 0.9 KB | Limpio                           |
-| `pet-plans.svg`       | Huella            | 0.7 KB | Limpio                           |
-| `support.svg`         | Corazon con pulso | 1.4 KB | Limpio                           |
+| `allies.svg`          | Apretón de manos  | Generado por el optimizador | Limpio (metadata C2PA eliminada) |
+| `veterinary-care.svg` | Estetoscopio      | Generado por el optimizador | Limpio |
+| `pet-plans.svg`       | Huella            | Generado por el optimizador | Limpio |
+| `support.svg`         | Corazón con pulso | Generado por el optimizador | Limpio |
 
 ## Caracteristicas tecnicas
 
@@ -24,5 +26,4 @@ Los cuatro iconos/badge de la ruleta de beneficios, entregados por SIM.
 ## Qué NO va aqui
 
 - No se añaden iconos lineales de `lucide-react` para reemplazar estos.
-- La regla de "no mezclar estilos de iconos" de `sim-diseno` se cumple: estos
-  badges se usan en la ruleta; Lucide se reserva para navegacion y acciones.
+- Lucide React se utiliza para controles de navegación y acciones de la interfaz.

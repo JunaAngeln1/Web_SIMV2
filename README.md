@@ -98,23 +98,26 @@ Todos los assets obligatorios para la v1 estan cubiertos:
 
 | Categoria             | Estado      | Detalle                                                                    |
 | --------------------- | ----------- | -------------------------------------------------------------------------- |
-| Logo                  | Recibido    | Simbolo oficial (cruz + mascotas) en `public/assets/sim-logo.svg`          |
-| Banners / asesora     | Recibidos   | `Banner Animales.webp`, `Banner Familia.webp` y `Asesora-veterinaria-con-huellas-pastel.webp` en `public/assets/images/hero-banners/` |
-| Mapa Colombia         | Derivado    | Mapa departamental en `public/assets/images/maps/`, con atribución/licencia CC BY-SA 4.0 en su README |
-| Iconos de beneficios  | Recibidos   | 4 badges oficiales en `public/assets/icons/`                               |
-| Imagenes de planes    | Recibidas   | 3 recortes (perro/gato) en `public/assets/images/plans/`                   |
-| Fotografias Nosotros  | Recibidas   | `about-team.webp` y `about-pet.webp` en `public/assets/images/about/`      |
-| Imagenes noticias     | Placeholder | 3 SVG 16:9 en `public/assets/images/news/` (a reemplazar con fotos de SIM) |
-| Favicons              | Generados   | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`                    |
+| Logo                  | Recibido    | `public/assets/brand/sim-logo.svg`                                         |
+| Banners / fotos Inicio| Recibidos   | Banners, asesora, perro bernés y cartel de urgencias en `public/assets/pages/inicio/banner/` |
+| Mapa Colombia         | Derivado    | `public/assets/pages/cobertura/colombia-departments.svg`, con licencia CC BY-SA 4.0 |
+| Iconos de beneficios  | Recibidos   | Badges oficiales en `public/assets/icons/benefits/`                        |
+| Imágenes de planes    | Recibidas   | Recortes en `public/assets/pages/planes/mascotas/`                         |
+| Fotografías Nosotros  | Recibidas   | Derivados en `public/assets/pages/nosotros/`                               |
+| Imágenes noticias     | Placeholder | 3 SVG 16:9 en `public/assets/pages/noticias/` (a reemplazar con fotos SIM) |
+| Infografías/contratos | Recibidos   | PDF de planes en `public/assets/pages/planes/documentos/`                 |
+| Favicons              | Generados   | `public/assets/brand/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` |
 | Fondos decorativos    | Recibido    | `fondo_verde_azul_turquesa.svg` y `fondo_sim_vector.svg` (disponibles; el hero usa banners) |
-| Componentes UI        | Implementado| `Button`, `Card`, `NewsCard`, `PageHero`, `PlanCard`, `PromoModal`, `SectionHeading` |
+| Componentes UI        | Implementado| `Button`, `Card`, `NewsCard`, `PageHero`, `PlanCard`, `UrgencyPosterModal`, `SectionHeading` |
 | Secciones             | Implementado| `Benefits`, `PlansSummary`, `PetManager`, `Allies`, `WhyChooseUs`, `FAQBanner`, `FeaturedNewsCarousel` |
-| Datos                 | Implementado| `src/data/plans.ts`, `src/data/news.ts` y `src/data/promos.ts`             |
+| Datos                 | Implementado| `src/data/plans.ts`, `src/data/news.ts` y `src/data/terms.ts`               |
 | Página detalle noticia| Implementado| `src/pages/NoticiaDetalle.tsx` y `src/pages/noticiaDetalleLoader.ts`       |
 
-Material derivado de los originales, que se conservan en `assets-original/` y no
-se desplegan en produccion. El gato protagonista (`sim-hero-cat.webp`) se conserva
-como asset de referencia; el hero actual usa los banners.
+Los originales privados se conservan organizados en `assets-private/` y no se
+despliegan en producción. `npm run assets:optimize` los procesa hacia las rutas
+públicas. Las fuentes Poppins y Manrope se instalan con Fontsource y se importan
+desde `src/styles/fonts.css`. `dist/` es una salida generada; no guardar ni editar
+recursos allí.
 
 ## Material pendiente de SIM
 

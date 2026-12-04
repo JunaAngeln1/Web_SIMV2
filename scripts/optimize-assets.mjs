@@ -3,7 +3,7 @@
  *
  * Pipeline de optimizacion de assets de S.I.M. (Servicios Integrales para Mascotas).
  *
- * Lee los originales de `assets-original/` (material entregado por SIM, nunca se
+ * Lee los originales de `assets-private/` (material entregado por SIM, nunca se
  * modifica) y genera los derivados optimizados en `public/assets/`.
  *
  * - Limpia metadata de procedencia (C2PA) y de editor (Inkscape / sodipodi).
@@ -22,7 +22,7 @@ import sharp from 'sharp'
 import { Resvg } from '@resvg/resvg-js'
 
 const ROOT = path.resolve(import.meta.dirname, '..')
-const SRC = path.join(ROOT, 'assets-original')
+const SRC = path.join(ROOT, 'assets-private')
 const OUT = path.join(ROOT, 'public', 'assets')
 
 const ICON_NAMES = ['allies', 'veterinary-care', 'pet-plans', 'support']
@@ -91,44 +91,56 @@ async function main() {
   console.log('\nOptimizando assets de S.I.M.\n')
 
   // ---------------------------------------------------------------- 1. Logo
-  const logoRaw = await fs.readFile(path.join(SRC, 'Logotipo oficial.svg'), 'utf8')
+  const logoRaw = await fs.readFile(path.join(SRC, 'brand', 'logo-oficial.svg'), 'utf8')
   const logo = cleanSvg(logoRaw)
-  await write('sim-logo.svg', logo)
+  await write(path.join('brand', 'sim-logo.svg'), logo)
 
   // ------------------------------------------------------- 2. Iconos oficiales
   for (const name of ICON_NAMES) {
-    const raw = await fs.readFile(path.join(SRC, 'icons', `${name}.svg`), 'utf8')
-    await write(path.join('icons', `${name}.svg`), cleanSvg(raw))
+    const raw = await fs.readFile(path.join(SRC, 'icons', 'benefits', `${name}.svg`), 'utf8')
+    await write(path.join('icons', 'benefits', `${name}.svg`), cleanSvg(raw))
   }
 
   // ------------------------------------------------------------ 3. Gato hero
-  const cat = await sharp(path.join(SRC, 'sim-hero-cat.png'))
+  const cat = await sharp(path.join(SRC, 'pages', 'inicio', 'gato-hero.png'))
     .resize({ width: 1400, withoutEnlargement: true })
     .webp({ quality: 82, alphaQuality: 90, effort: 6 })
     .toBuffer()
-  await write('sim-hero-cat.webp', cat)
+  await write(path.join('pages', 'inicio', 'gato-hero.webp'), cat)
 
   // ------------------------------------- 4. Fotografias de Nosotros (frame 0)
-  const aboutTeam = await sharp(path.join(SRC, 'about-veterinary-team.webp'), { page: 0 })
+  const aboutTeam = await sharp(path.join(SRC, 'pages', 'nosotros', 'about-veterinary-team.webp'), { page: 0 })
     .webp({ quality: 80, effort: 6 })
     .toBuffer()
-  await write(path.join('images', 'about-team.webp'), aboutTeam)
+  await write(path.join('pages', 'nosotros', 'equipo.webp'), aboutTeam)
 
-  const aboutPet = await sharp(path.join(SRC, 'about-veterinary-team2.webp'), { page: 0 })
+  const aboutPet = await sharp(path.join(SRC, 'pages', 'nosotros', 'about-veterinary-team2.webp'), { page: 0 })
     .webp({ quality: 80, effort: 6 })
     .toBuffer()
-  await write(path.join('images', 'about-pet.webp'), aboutPet)
+  await write(path.join('pages', 'nosotros', 'mascota.webp'), aboutPet)
 
-  // ------------------------------------- 5. Favicons derivados del logo oficial
+  // ------------------------------------------------------- 5. Assets de Inicio
+  const mountainDog = await sharp(path.join(SRC, 'pages', 'inicio', 'perro-montana-bernes.png'))
+    .resize({ width: 1600, withoutEnlargement: true })
+    .webp({ quality: 84, effort: 6 })
+    .toBuffer()
+  await write(path.join('pages', 'inicio', 'banner', 'perro-montana-bernes.webp'), mountainDog)
+
+  const urgencyPoster = await sharp(path.join(SRC, 'pages', 'inicio', 'cartel-urgencias-sim.webp'))
+    .webp({ quality: 86, effort: 6 })
+    .toBuffer()
+  await write(path.join('pages', 'inicio', 'banner', 'cartel-urgencias-sim.webp'), urgencyPoster)
+
+  // ------------------------------------- 6. Favicons derivados del logo oficial
   const box = await contentBBox(logo)
   const side = Math.max(box.width, box.height) * 1.06
   const cx = box.x + box.width / 2
   const cy = box.y + box.height / 2
   const faviconSvg = setViewBox(logo, `${cx - side / 2} ${cy - side / 2} ${side} ${side}`)
-  await write('favicon.svg', faviconSvg)
+  await write(path.join('brand', 'favicon.svg'), faviconSvg)
 
   const favicon32 = new Resvg(faviconSvg, { fitTo: { mode: 'width', value: 32 } }).render().asPng()
-  await write('favicon-32.png', favicon32)
+  await write(path.join('brand', 'favicon-32.png'), favicon32)
 
   const appleTouch = new Resvg(faviconSvg, {
     background: '#ffffff',
@@ -136,7 +148,7 @@ async function main() {
   })
     .render()
     .asPng()
-  await write('apple-touch-icon.png', appleTouch)
+  await write(path.join('brand', 'apple-touch-icon.png'), appleTouch)
 
   console.log('\nListo.\n')
 }
