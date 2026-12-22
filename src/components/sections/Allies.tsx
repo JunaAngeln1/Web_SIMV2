@@ -67,22 +67,12 @@ export default function Allies() {
             {MARCADORES.map((point, index) => (
               <span
                 key={index}
-                className="group inline-block"
+                className="absolute -translate-x-1/2 -translate-y-full text-verde-corporativo drop-shadow-md"
                 style={{ left: `${point.x}%`, top: `${point.y}%` }}
+                title={point.ciudad}
               >
-                <span
-                  className="absolute -translate-x-1/2 -translate-y-full text-verde-corporativo drop-shadow-md"
-                >
-                  <MapPin className="h-[17px] w-[17px] fill-verde-corporativo stroke-white" strokeWidth={1.5} />
-                  <span className="absolute left-1/2 top-[4px] h-[4px] w-[4px] -translate-x-1/2 rounded-full bg-white" />
-                </span>
-
-                {/* Burbuja con el nombre de la ciudad: oculta por defecto, se muestra al pasar el mouse */}
-                <span
-                  className="absolute -top-[28px] left-1/2 -translate-x-1/2 whitespace-nowrap px-1.5 py-0.5 rounded text-[10px] font-bold text-white bg-azul-petroleo/90 drop-shadow-sm border border-white/20 opacity-0 pointer-events-none transition-opacity duration-200 group-hover:opacity-100"
-                >
-                  {point.ciudad}
-                </span>
+                <MapPin className="h-[17px] w-[17px] fill-verde-corporativo stroke-white" strokeWidth={1.5} />
+                <span className="absolute left-1/2 top-[4px] h-[4px] w-[4px] -translate-x-1/2 rounded-full bg-white" />
               </span>
             ))}
           </div>
