@@ -19,7 +19,7 @@ const MARCADORES = [
   { ciudad: 'Barranquilla', x: 35, y: 16 },
   { ciudad: 'Manizales', x: 37, y: 43 },
   { ciudad: 'Armenia', x: 36, y: 50 },
-  { ciudad: 'Valledupar', x: 35, y: 26 },
+  { ciudad: 'Valledupar', x: 37, y: 23 },
   { ciudad: 'Ibagué', x: 51, y: 52 },
 ]
 
