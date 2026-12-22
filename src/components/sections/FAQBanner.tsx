@@ -128,20 +128,20 @@ export default function FAQBanner() {
               data-purpose="banner-image"
               className="relative aspect-[16/9] w-full overflow-hidden rounded-[20px] shadow-medio"
             >
-              {/* Degradado oscuro sobre el lado izquierdo para legibilidad */}
-              <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-azul-oscuro/70 via-azul-oscuro/30 to-transparent pointer-events-none" />
+              {/* Degradado oscuro sobre el lado izquierdo para legibilidad (más oscuro para contraste con texto claro) */}
+              <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-azul-oscuro/90 via-azul-oscuro/50 to-transparent pointer-events-none" />
               <img
-                src="/assets/pages/inicio/banner/banner-familia.webp"
-                alt="Banner familia: mascotas protegidas con SIM"
+                src="/assets/pages/inicio/banner/perro-montana-bernes.webp"
+                alt="Perro de montaña bernés sobre fondo azul"
                 data-purpose="banner-photo"
                 className="w-full h-full object-cover object-center"
               />
             </div>
 
-            {/* Contenido del banner sobre la imagen */}
+            {/* Contenido del banner sobre la imagen (alineado a la derecha para no tapar la cara del perro) */}
             <div
               data-purpose="banner-content"
-              className="absolute inset-0 z-10 flex flex-col justify-center p-4 text-white sm:p-8 lg:p-12"
+              className="absolute inset-y-0 z-10 flex flex-col justify-center p-4 text-white sm:p-8 lg:p-12 pr-[10%] lg:pr-[20%] text-right"
             >
               <h3
                 data-purpose="banner-title"
@@ -151,7 +151,7 @@ export default function FAQBanner() {
               </h3>
               <p
                 data-purpose="banner-description"
-                className="mb-5 max-w-lg text-sm leading-relaxed text-white/90 drop-shadow-sm sm:mb-6 sm:text-base"
+                className="mb-5 max-w-lg text-sm leading-relaxed text-white/95 drop-shadow-sm sm:mb-6 sm:text-base"
               >
                 Empieza hoy a cuidar su bienestar con SIM.
               </p>
