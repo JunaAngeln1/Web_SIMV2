@@ -128,8 +128,6 @@ export default function FAQBanner() {
               data-purpose="banner-image"
               className="relative aspect-[16/9] w-full overflow-hidden rounded-[20px] shadow-medio"
             >
-              {/* Degradado oscuro sobre el lado izquierdo para legibilidad (más oscuro para contraste con texto claro) */}
-              <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-azul-oscuro/90 via-azul-oscuro/50 to-transparent pointer-events-none" />
               <img
                 src="/assets/pages/inicio/banner/perro-montana-bernes.webp"
                 alt="Perro de montaña bernés sobre fondo azul"
