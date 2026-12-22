@@ -16,10 +16,10 @@ const MARCADORES = [
   { ciudad: 'Bogotá', x: 52, y: 36 },
   { ciudad: 'Medellín', x: 31, y: 32 },
   { ciudad: 'Cali', x: 30, y: 64 },
-  { ciudad: 'Barranquilla', x: 35, y: 16 },
+  { ciudad: 'Barranquilla', x: 35, y: 22 },
   { ciudad: 'Manizales', x: 37, y: 43 },
   { ciudad: 'Armenia', x: 36, y: 50 },
-  { ciudad: 'Valledupar', x: 37, y: 37 },
+  { ciudad: 'Valledupar', x: 42, y: 37 },
   { ciudad: 'Ibagué', x: 51, y: 52 },
 ]
 
