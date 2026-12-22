@@ -11,16 +11,16 @@ const CARACTERISTICAS_RED = [
 ]
 
 // Marcadores por ciudad con IPS veterinarias aliadas
-// Coordenadas aproximadas (x, y en %) sobre el mapa de departamentos de Colombia
+// Coordenadas (x, y en %) ajustadas al mapa de departamentos de Colombia
 const MARCADORES = [
-  { ciudad: 'Bogotá', x: 50, y: 40 },
-  { ciudad: 'Medellín', x: 30, y: 35 },
-  { ciudad: 'Cali', x: 28, y: 62 },
-  { ciudad: 'Barranquilla', x: 76, y: 22 },
-  { ciudad: 'Manizales', x: 36, y: 46 },
-  { ciudad: 'Armenia', x: 35, y: 53 },
-  { ciudad: 'Valledupar', x: 72, y: 30 },
-  { ciudad: 'Ibagué', x: 50, y: 56 },
+  { ciudad: 'Bogotá', x: 52, y: 36 },
+  { ciudad: 'Medellín', x: 31, y: 32 },
+  { ciudad: 'Cali', x: 30, y: 64 },
+  { ciudad: 'Barranquilla', x: 78, y: 16 },
+  { ciudad: 'Manizales', x: 37, y: 43 },
+  { ciudad: 'Armenia', x: 36, y: 50 },
+  { ciudad: 'Valledupar', x: 74, y: 26 },
+  { ciudad: 'Ibagué', x: 51, y: 52 },
 ]
 
 export default function Allies() {
