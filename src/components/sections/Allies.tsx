@@ -10,13 +10,17 @@ const CARACTERISTICAS_RED = [
   { label: 'Cobertura regional', Icon: MapPin },
 ]
 
-// Puntos representativos y agrupados en el entorno de Bogotá y Cundinamarca.
+// Marcadores por ciudad con IPS veterinarias aliadas
+// Coordenadas aproximadas (x, y en %) sobre el mapa de departamentos de Colombia
 const MARCADORES = [
-  { x: 64, y: 45 },
-  { x: 67, y: 47 },
-  { x: 62, y: 49 },
-  { x: 66, y: 51 },
-  { x: 69, y: 53 },
+  { ciudad: 'Bogotá', x: 50, y: 40 },
+  { ciudad: 'Medellín', x: 30, y: 35 },
+  { ciudad: 'Cali', x: 28, y: 62 },
+  { ciudad: 'Barranquilla', x: 76, y: 22 },
+  { ciudad: 'Manizales', x: 36, y: 46 },
+  { ciudad: 'Armenia', x: 35, y: 53 },
+  { ciudad: 'Valledupar', x: 72, y: 30 },
+  { ciudad: 'Ibagué', x: 50, y: 56 },
 ]
 
 export default function Allies() {
@@ -63,12 +67,17 @@ export default function Allies() {
             {MARCADORES.map((point, index) => (
               <span
                 key={index}
-                aria-hidden="true"
-                className="absolute -translate-x-1/2 -translate-y-full text-verde-corporativo drop-shadow-sm"
+                className="absolute -translate-x-1/2 -translate-y-full text-verde-corporativo drop-shadow-md"
                 style={{ left: `${point.x}%`, top: `${point.y}%` }}
+                title={point.ciudad}
               >
                 <MapPin className="h-[17px] w-[17px] fill-verde-corporativo stroke-white" strokeWidth={1.5} />
                 <span className="absolute left-1/2 top-[4px] h-[4px] w-[4px] -translate-x-1/2 rounded-full bg-white" />
+                <span
+                  className="absolute -top-[24px] left-1/2 -translate-x-1/2 whitespace-nowrap px-1.5 py-0.5 rounded text-[10px] font-bold text-white bg-azul-petroleo/90 drop-shadow-sm border border-white/20"
+                >
+                  {point.ciudad}
+                </span>
               </span>
             ))}
           </div>
