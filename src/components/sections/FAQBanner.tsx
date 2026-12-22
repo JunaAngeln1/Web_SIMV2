@@ -136,10 +136,10 @@ export default function FAQBanner() {
               />
             </div>
 
-            {/* Contenido del banner sobre la imagen (alineado a la derecha para no tapar la cara del perro) */}
+            {/* Contenido del banner sobre la imagen (alineado a la izquierda con salto de línea si es necesario) */}
             <div
               data-purpose="banner-content"
-              className="absolute inset-y-0 z-10 flex flex-col justify-center p-4 text-white sm:p-8 lg:p-12 pr-[10%] lg:pr-[20%] text-right"
+              className="absolute inset-y-0 z-10 flex flex-col justify-center p-4 text-white sm:p-8 lg:p-12 pl-6 lg:pl-10 text-left max-w-[80%]"
             >
               <h3
                 data-purpose="banner-title"
