@@ -145,7 +145,7 @@ export default function FAQBanner() {
                 data-purpose="banner-title"
                 className="mb-3 font-titulos text-lg font-bold leading-tight text-white drop-shadow-md sm:mb-4 sm:text-xl lg:text-[28px]"
               >
-                Tu mascota merece estar protegida.
+                Tu mascota merece estar<br className="hidden md:block" />protegida.
               </h3>
               <p
                 data-purpose="banner-description"
