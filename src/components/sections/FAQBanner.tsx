@@ -141,19 +141,17 @@ export default function FAQBanner() {
             {/* Contenido del banner sobre la imagen (alineado a la derecha para no tapar la cara del perro) */}
             <div
               data-purpose="banner-content"
-              className="absolute inset-y-0 z-10 flex flex-col justify-center p-4 sm:p-8 lg:p-12 pr-[10%] lg:pr-[20%] text-right"
+              className="absolute inset-y-0 z-10 flex flex-col justify-center p-4 text-white sm:p-8 lg:p-12 pr-[10%] lg:pr-[20%] text-right"
             >
-              {/* Fondo oscuro semitransparente detrás del texto para asegurar contraste */}
-              <div className="absolute inset-0 bg-black/40 backdrop-blur-sm pointer-events-none" />
               <h3
                 data-purpose="banner-title"
-                className="mb-3 font-titulos text-lg font-bold leading-tight text-amber-300 drop-shadow-lg sm:mb-4 sm:text-xl lg:text-[28px] relative z-10"
+                className="mb-3 font-titulos text-lg font-bold leading-tight text-white drop-shadow-md sm:mb-4 sm:text-xl lg:text-[28px]"
               >
                 Tu mascota merece estar protegida.
               </h3>
               <p
                 data-purpose="banner-description"
-                className="mb-5 max-w-lg text-sm leading-relaxed text-amber-200 drop-shadow-md sm:mb-6 sm:text-base relative z-10"
+                className="mb-5 max-w-lg text-sm leading-relaxed text-white/95 drop-shadow-sm sm:mb-6 sm:text-base"
               >
                 Empieza hoy a cuidar su bienestar con SIM.
               </p>
