@@ -131,8 +131,8 @@ export default function FAQBanner() {
               {/* Degradado oscuro sobre el lado izquierdo para legibilidad */}
               <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-azul-oscuro/70 via-azul-oscuro/30 to-transparent pointer-events-none" />
               <img
-                src="/assets/pages/inicio/banner/perro-montana-bernes.webp"
-                alt="Perro de montaña bernés sobre fondo azul"
+                src="/assets/pages/inicio/banner/banner-familia.webp"
+                alt="Banner familia: mascotas protegidas con SIM"
                 data-purpose="banner-photo"
                 className="w-full h-full object-cover object-center"
               />
