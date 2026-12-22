@@ -22,7 +22,7 @@ interface HeroSlide {
 
 const HERO_SLIDES: HeroSlide[] = [
   {
-    image: '/assets/pages/inicio/banner/banner-familia.webp',
+    image: '/assets/pages/inicio/banner/banner-Familia.webp',
     title: 'Ellos son parte de tu familia.',
     description:
       'Su bienestar también es nuestra prioridad. Planes de asistencia veterinaria para cuidar, proteger y acompañar a tus mascotas.',
