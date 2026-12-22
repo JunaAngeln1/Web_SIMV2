@@ -73,11 +73,6 @@ export default function Allies() {
               >
                 <MapPin className="h-[17px] w-[17px] fill-verde-corporativo stroke-white" strokeWidth={1.5} />
                 <span className="absolute left-1/2 top-[4px] h-[4px] w-[4px] -translate-x-1/2 rounded-full bg-white" />
-                <span
-                  className="absolute -top-[24px] left-1/2 -translate-x-1/2 whitespace-nowrap px-1.5 py-0.5 rounded text-[10px] font-bold text-white bg-azul-petroleo/90 drop-shadow-sm border border-white/20"
-                >
-                  {point.ciudad}
-                </span>
               </span>
             ))}
           </div>
