@@ -186,8 +186,8 @@ export default function Nosotros() {
                 {/* Columna izquierda: fotografía */}
                 <div className="relative h-[320px] sm:h-[400px] lg:h-auto lg:min-h-[420px]">
                   <img
-                    src="/assets/pages/nosotros/mascota.webp"
-                    alt="Gato disfrutando del aire libre"
+                    src="/assets/pages/nosotros/close-up-veterinarian-taking-care-dog.webp"
+                    alt="Veterinaria atendiendo a un perro"
                     className="absolute inset-0 w-full h-full object-cover object-center"
                     loading="lazy"
                   />
