@@ -1,165 +1,237 @@
+/**
+ * src/pages/Nosotros.tsx
+ *
+ * Sección «Nosotros» de S.I.M.
+ * Diseño corporativo con encabezado, presentación institucional,
+ * tarjetas de estadísticas animadas, bloque emocional y cinta de aliados.
+ */
+import { useEffect, useRef, useState } from 'react'
+import { ArrowRight, Handshake, HeartPulse, PawPrint } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import Container from '@/components/layout/Container'
 import Header from '@/components/layout/Header'
-import PageHero from '@/components/ui/PageHero'
-import { ArrowRight, PawPrint, Shield, Users } from 'lucide-react'
+import AnimatedCounter from '@/components/ui/AnimatedCounter'
+import AlliesCarousel from '@/components/sections/AlliesCarousel'
+
+/* Hook: revela elementos al entrar en el viewport */
+function useReveal<T extends HTMLElement>() {
+  const ref = useRef<T>(null)
+  const [visible, setVisible] = useState(false)
+
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setVisible(true)
+          observer.disconnect()
+        }
+      },
+      { threshold: 0.15 },
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
+  return { ref, visible }
+}
+
+/* Envoltorio animado de aparición progresiva */
+function Reveal({
+  children,
+  delay = 0,
+  className = '',
+}: {
+  children: React.ReactNode
+  delay?: number
+  className?: string
+}) {
+  const { ref, visible } = useReveal<HTMLDivElement>()
+  return (
+    <div
+      ref={ref}
+      className={className}
+      style={{
+        opacity: visible ? 1 : 0,
+        transform: visible ? 'translateY(0)' : 'translateY(24px)',
+        transition: `opacity 0.6s ease ${delay}ms, transform 0.6s ease ${delay}ms`,
+      }}
+    >
+      {children}
+    </div>
+  )
+}
+
+/* Datos de las tarjetas de estadísticas */
+const STATS = [
+  {
+    value: 4000,
+    label: 'Mascotas afiliadas',
+    Icon: PawPrint,
+    iconBg: '#EAF6FC',
+    borderColor: '#B8E0F5',
+    accentColor: '#087DB5',
+  },
+  {
+    value: 250,
+    label: 'Convenios estratégicos',
+    Icon: Handshake,
+    iconBg: '#EAF6FC',
+    borderColor: '#B8E0F5',
+    accentColor: '#087DB5',
+  },
+  {
+    value: 3500,
+    label: 'Familias satisfechas',
+    Icon: HeartPulse,
+    iconBg: '#EAF6FC',
+    borderColor: '#B8E0F5',
+    accentColor: '#75C934',
+  },
+]
 
 export default function Nosotros() {
   return (
-    <main data-page="nosotros" className="pt-[80px] sm:pt-[96px] pb-20 sm:pb-24">
+    <main data-page="nosotros" className="pt-[80px] sm:pt-[96px] pb-16 sm:pb-20 bg-white">
       <Header />
-      <PageHero
-        title="Nosotros"
-        subtitle="Qué es S.I.M., nuestra misión, propuesta de valor y cifras institucionales."
-      />
 
-      <div className="relative">
-        <Container>
-          {/* === ENCABEZADO INSTITUCIONAL === */}
-          <section data-section="nosotros-encabezado" aria-label="Encabezado institucional" className="mt-12 mb-16">
-            <div data-purpose="nosotros-encabezado-contenido" className="text-center">
-              {/* Línea horizontal azul pastel detrás de la cápsula */}
-              <div
-                data-purpose="linea-horizontal"
-                className="w-full h-[1px] bg-[#91D5FF] -z-10 pointer-events-none"
-              />
+      <Container>
+        {/* === A. ENCABEZADO === */}
+        <section data-section="nosotros-header" className="pt-8 sm:pt-12">
+          <Reveal>
+            <div className="flex items-start gap-3">
+              {/* Línea vertical azul */}
+              <div className="w-1 h-10 sm:h-12 bg-[#087DB5] rounded-full mt-1 shrink-0" />
+              <div>
+                <h1 className="font-titulos text-3xl sm:text-4xl font-bold text-[#123F65] leading-tight">
+                  Nosotros
+                </h1>
+                <p className="text-sm sm:text-base text-gris-texto mt-1">
+                  Conoce quiénes somos y qué nos mueve.
+                </p>
+              </div>
+            </div>
+          </Reveal>
 
-              {/* Cápsula S.I.M. */}
-              <span
-                data-purpose="badge-sim"
-                className="inline-block px-6 py-1.5 rounded-full bg-[#C8E9FF] text-[#0B3768] font-bold text-sm tracking-wide"
-              >
-                S.I.M.
+          {/* Línea horizontal con etiqueta SIM */}
+          <Reveal delay={100}>
+            <div className="relative flex items-center mt-8 mb-10">
+              <div className="flex-1 h-px bg-[#087DB5]/30" />
+              <span className="mx-4 px-5 py-1 rounded-full bg-[#087DB5] text-white text-xs sm:text-sm font-semibold tracking-wider select-none">
+                SIM
               </span>
-
-              {/* Título principal */}
-              <h1
-                data-purpose="titulo-principal"
-                className="mt-8 sm:mt-10 text-4xl sm:text-5xl lg:text-6xl font-titulos font-extrabold text-[#103C70] text-center leading-tight"
-              >
-                Servicios Integrales para Mascotas
-              </h1>
-
-              {/* Subtítulo */}
-              <p
-                data-purpose="subtitulo-eps"
-                className="mt-6 sm:mt-8 text-2xl sm:text-[30px] font-bold text-[#0B3768]"
-              >
-                ¿EPS para mascotas?
-              </p>
-
-              {/* Texto descriptivo de la empresa */}
-              <p
-                data-purpose="descripcion-empresa"
-                className="mt-6 sm:mt-8 text-base sm:text-lg text-[#59677F] leading-relaxed text-left max-w-[700px] mx-auto"
-              >
-                Sí. Somos una Empresa Promotora de Servicios de Salud para perros y gatos. Nuestra
-                misión es garantizar la prestación de servicios veterinarios a través de nuestros
-                planes de atención y promover los diferentes servicios que se prestan en el sector
-                veterinario del país.
-              </p>
+              <div className="flex-1 h-px bg-[#087DB5]/30" />
             </div>
-          </section>
+          </Reveal>
+        </section>
 
-          {/* === TARJETAS DE ESTADÍSTICAS === */}
-          <section data-section="nosotros-estadisticas" aria-label="Estadísticas institucionales" className="mb-20">
-            <div data-purpose="tarjetas-contenedor" className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-[900px] mx-auto">
-              {/* Tarjeta 1: Mascotas afiliadas */}
-              <div
-                data-purpose="tarjeta-mascotas"
-                className="relative p-8 sm:p-10 rounded-[25px] bg-[#FFFFFF] border border-[#91D5FF] shadow-[0_4px_18px_rgba(5,69,100,0.06)]"
-              >
-                <div className="w-12 h-12 rounded-full bg-[#C8E9FF] flex items-center justify-center mb-6 sm:mb-8">
-                  <PawPrint className="w-6 h-6 text-[#0B3768]" />
-                </div>
-                <div className="text-4xl sm:text-5xl font-titulos font-extrabold text-[#103C70] mb-3">
-                  +4000
-                </div>
-                <p className="text-base text-[#59677F] leading-tight text-center">
-                  mascotas afiliadas
-                </p>
-              </div>
+        {/* === B. PRESENTACIÓN INSTITUCIONAL === */}
+        <section data-section="nosotros-presentacion" className="text-center mb-12 sm:mb-16">
+          <Reveal delay={150}>
+            <p className="text-sm sm:text-base font-semibold tracking-[0.15em] uppercase text-[#087DB5] mb-3">
+              Servicios Integrales para Mascotas
+            </p>
+          </Reveal>
+          <Reveal delay={250}>
+            <h2 className="font-titulos text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#123F65] leading-tight mb-5">
+              ¿EPS para mascotas?
+            </h2>
+          </Reveal>
+          <Reveal delay={350}>
+            <p className="text-base sm:text-lg text-gris-texto max-w-[640px] mx-auto leading-relaxed">
+              Somos una empresa comprometida con el bienestar y la protección de tus compañeros de
+              vida.
+            </p>
+          </Reveal>
+        </section>
 
-              {/* Tarjeta 2: Convenios estratégicos */}
-              <div
-                data-purpose="tarjeta-convenios"
-                className="relative p-8 sm:p-10 rounded-[25px] bg-[#FFFFFF] border border-[#DDF2D2] shadow-[0_4px_18px_rgba(5,69,100,0.06)]"
-              >
-                <div className="w-12 h-12 rounded-full bg-[#DDF2D2] flex items-center justify-center mb-6 sm:mb-8">
-                  <Shield className="w-6 h-6 text-[#0B3768]" />
-                </div>
-                <div className="text-4xl sm:text-5xl font-titulos font-extrabold text-[#103C70] mb-3">
-                  +250
-                </div>
-                <p className="text-base text-[#59677F] leading-tight text-center">
-                  convenios estratégicos
-                </p>
-              </div>
+        {/* === C. TARJETAS DE ESTADÍSTICAS === */}
+        <section data-section="nosotros-stats" className="mb-14 sm:mb-20">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6 max-w-[960px] mx-auto">
+            {STATS.map((stat, i) => (
+              <Reveal key={stat.label} delay={i * 120}>
+                <div
+                  className="relative bg-white rounded-[16px] border overflow-hidden h-full flex flex-col items-center justify-center px-6 py-8 sm:py-10 transition-shadow duration-300 hover:shadow-[0_8px_24px_rgba(8,125,181,0.12)]"
+                  style={{ borderColor: stat.borderColor, boxShadow: '0 2px 12px rgba(0,0,0,0.04)' }}
+                >
+                  {/* Contenido */}
+                  <div
+                    className="w-14 h-14 rounded-full flex items-center justify-center mb-5"
+                    style={{ backgroundColor: stat.iconBg }}
+                  >
+                    <stat.Icon className="w-7 h-7 text-[#087DB5]" strokeWidth={2} />
+                  </div>
+                  <div className="font-titulos text-3xl sm:text-4xl font-extrabold text-[#123F65] mb-2">
+                    <AnimatedCounter target={stat.value} />
+                  </div>
+                  <p className="text-sm sm:text-base text-gris-texto text-center">{stat.label}</p>
 
-              {/* Tarjeta 3: Familias satisfechas */}
-              <div
-                data-purpose="tarjeta-familias"
-                className="relative p-8 sm:p-10 rounded-[25px] bg-[#FFFFFF] border border-[#91D5FF] shadow-[0_4px_18px_rgba(5,69,100,0.06)]"
-              >
-                <div className="w-12 h-12 rounded-full bg-[#C8E9FF] flex items-center justify-center mb-6 sm:mb-8">
-                  <Users className="w-6 h-6 text-[#0B3768]" />
+                  {/* Detalle inferior de color */}
+                  <div
+                    className="absolute bottom-0 left-0 right-0 h-1"
+                    style={{ backgroundColor: stat.accentColor }}
+                  />
                 </div>
-                <div className="text-4xl sm:text-5xl font-titulos font-extrabold text-[#103C70] mb-3">
-                  +3500
-                </div>
-                <p className="text-base text-[#59677F] leading-tight text-center">
-                  familias satisfechas
-                </p>
-              </div>
-            </div>
-          </section>
+              </Reveal>
+            ))}
+          </div>
+        </section>
 
-          {/* === BLOQUE INFERIOR: MÁS QUE UN PLAN, UNA FAMILIA === */}
-          <section data-section="nosotros-manada" aria-label="Más que un plan, una familia" className="relative">
-            <div
-              data-purpose="tarjeta-manada"
-              className="bg-[#F1F9EA] rounded-[35px] shadow-sm overflow-hidden max-w-[1200px] mx-auto"
-            >
-              <div className="grid grid-cols-1 lg:grid-cols-2 items-start lg:items-center">
-                {/* Columna izquierda: fotografía de mascota */}
-                <div data-purpose="columna-foto" className="relative w-full h-[400px] lg:h-full">
+        {/* === D. BLOQUE EMOCIONAL === */}
+        <section data-section="nosotros-emocional" className="mb-14 sm:mb-20">
+          <Reveal>
+            <div className="bg-[#EAF6FC] rounded-[20px] overflow-hidden shadow-[0_2px_16px_rgba(0,0,0,0.05)]">
+              <div className="grid grid-cols-1 lg:grid-cols-2">
+                {/* Columna izquierda: fotografía */}
+                <div className="relative h-[320px] sm:h-[400px] lg:h-auto lg:min-h-[420px]">
                   <img
                     src="/assets/pages/nosotros/mascota.webp"
-                    alt="Cachorro Boston Terrier sentado mirando a la cámara"
-                    className="w-full h-full object-cover object-center"
+                    alt="Gato disfrutando del aire libre"
+                    className="absolute inset-0 w-full h-full object-cover object-center"
                     loading="lazy"
                   />
                 </div>
 
-                {/* Columna derecha: contenido textual */}
-                <div data-purpose="columna-texto" className="p-8 sm:p-12 lg:p-16">
-                  <h2
-                    data-purpose="titulo-manada"
-                    className="text-2xl sm:text-3xl lg:text-4xl font-titulos font-extrabold text-[#103C70] leading-tight"
-                  >
-                    Más que un plan, una familia
+                {/* Columna derecha: contenido */}
+                <div className="flex flex-col justify-center px-7 sm:px-10 lg:px-14 py-10 sm:py-14">
+                  <h2 className="font-titulos text-3xl sm:text-4xl lg:text-[44px] font-extrabold text-[#123F65] leading-[1.15] mb-5">
+                    Más que un plan,
+                    <br />
+                    <span className="text-[#087DB5]">una familia.</span>
                   </h2>
-                  <p
-                    data-purpose="descripcion-manada"
-                    className="mt-6 sm:mt-8 text-base sm:text-lg text-[#59677F] leading-relaxed max-w-lg"
-                  >
-                    En S.I.M. trabajamos cada día para que tu mascota reciba la mejor atención
-                    veterinaria. Con más de 4000 mascotas afiliadas y una red creciente de IPS
-                    aliadas, somos la manada que cuida de los que más quieres.
+                  {/* Subrayado verde */}
+                  <div className="w-20 h-1 bg-[#75C934] rounded-full mb-7" />
+
+                  <p className="text-base sm:text-lg text-gris-texto leading-relaxed mb-4 max-w-lg">
+                    En S.I.M. trabajamos cada día para que tu mascota reciba el cuidado, la atención
+                    y la protección que merece.
                   </p>
-                  <button
-                    type="button"
-                    data-purpose="boton-planes"
-                    className="mt-8 sm:mt-10 inline-flex items-center gap-2 rounded-full border border-[#8BC65C] bg-[#FFFFFF] px-8 py-3.5 text-base sm:text-lg font-bold text-[#0B3768] hover:bg-[#F1F9EA] transition-colors duration-200"
+                  <p className="text-base sm:text-lg text-gris-texto leading-relaxed mb-8 max-w-lg">
+                    Porque entendemos que no es solo una mascota, es parte de tu familia.
+                  </p>
+
+                  {/* Botón */}
+                  <Link
+                    to="/planes"
+                    className="inline-flex items-center gap-3 self-start bg-[#087DB5] hover:bg-[#066A9A] text-white font-semibold text-sm sm:text-base rounded-full pl-6 pr-3 py-3 transition-colors duration-200 group"
                   >
                     Conoce nuestros planes
-                    <ArrowRight className="w-5 h-5" />
-                  </button>
+                    <span className="w-8 h-8 rounded-full bg-white flex items-center justify-center shrink-0">
+                      <ArrowRight className="w-4 h-4 text-[#087DB5] transition-transform duration-200 group-hover:translate-x-0.5" />
+                    </span>
+                  </Link>
                 </div>
               </div>
             </div>
-          </section>
-        </Container>
-      </div>
+          </Reveal>
+        </section>
+
+        {/* === E. CINTA ANIMADA DE ALIADOS === */}
+        <Reveal delay={100}>
+          <AlliesCarousel />
+        </Reveal>
+      </Container>
     </main>
   )
 }

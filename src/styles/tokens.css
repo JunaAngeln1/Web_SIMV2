@@ -40,6 +40,13 @@
   --color-verde-fondo: #F1F9EA;
   --color-gris-azulado-texto: #59677F;
 
+  /* Paleta de diseño de referencia Nosotros */
+  --color-azul-corporativo: #087DB5;
+  --color-azul-titulo: #123F65;
+  --color-celeste-suave: #EAF6FC;
+  --color-verde-complementario: #75C934;
+  --color-gris-texto: #687786;
+
   /* Colores de legado mantenidos para retrocompatibilidad */
   --color-verde-sim: #659D0D;
   --color-azul-institucional: #054564;
