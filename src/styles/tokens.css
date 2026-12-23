@@ -30,6 +30,16 @@
   --color-azul-grisaceo: #D3E4E9;
   --color-azul-oscuro: #003047;
 
+  /* Colores específicos de la sección Nosotros (Guía de Diseño S.I.M.) */
+  --color-azul-marino: #103C70;
+  --color-azul-institucional: #0B3768;
+  --color-azul-pastel: #C8E9FF;
+  --color-azul-bordes: #91D5FF;
+  --color-verde-pastel-suave: #DDF2D2;
+  --color-verde-salvia: #8BC65C;
+  --color-verde-fondo: #F1F9EA;
+  --color-gris-azulado-texto: #59677F;
+
   /* Colores de legado mantenidos para retrocompatibilidad */
   --color-verde-sim: #659D0D;
   --color-azul-institucional: #054564;

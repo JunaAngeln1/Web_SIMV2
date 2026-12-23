@@ -1,65 +1,80 @@
 import Container from '@/components/layout/Container'
 import Header from '@/components/layout/Header'
 import PageHero from '@/components/ui/PageHero'
-import { ArrowRight, Handshake, PawPrint, Users } from 'lucide-react'
+import { ArrowRight, PawPrint, Shield, Users } from 'lucide-react'
 
 export default function Nosotros() {
   return (
-    <main data-page="nosotros" className="pt-[80px] sm:pt-[96px] pb-16 sm:pb-20">
+    <main data-page="nosotros" className="pt-[80px] sm:pt-[96px] pb-20 sm:pb-24">
       <Header />
       <PageHero
         title="Nosotros"
         subtitle="Qué es S.I.M., nuestra misión, propuesta de valor y cifras institucionales."
       />
+
       <div className="relative">
         <Container>
-          <section
-            data-section="nosotros-institucional"
-            aria-label="Nosotros"
-            className="relative mt-10"
-          >
-            <div data-purpose="nosotros-contenido">
-              <p className="text-gris-azulado">S.I.M.</p>
-              <p className="mt-2 text-lg font-titulos text-azul-petroleo">
+          {/* === ENCABEZADO INSTITUCIONAL === */}
+          <section data-section="nosotros-encabezado" aria-label="Encabezado institucional" className="mt-12 mb-16">
+            <div data-purpose="nosotros-encabezado-contenido" className="text-center">
+              {/* Línea horizontal azul pastel detrás de la cápsula */}
+              <div
+                data-purpose="linea-horizontal"
+                className="w-full h-[1px] bg-[#91D5FF] -z-10 pointer-events-none"
+              />
+
+              {/* Cápsula S.I.M. */}
+              <span
+                data-purpose="badge-sim"
+                className="inline-block px-6 py-1.5 rounded-full bg-[#C8E9FF] text-[#0B3768] font-bold text-sm tracking-wide"
+              >
+                S.I.M.
+              </span>
+
+              {/* Título principal */}
+              <h1
+                data-purpose="titulo-principal"
+                className="mt-8 sm:mt-10 text-4xl sm:text-5xl lg:text-6xl font-titulos font-extrabold text-[#103C70] text-center leading-tight"
+              >
                 Servicios Integrales para Mascotas
+              </h1>
+
+              {/* Subtítulo */}
+              <p
+                data-purpose="subtitulo-eps"
+                className="mt-6 sm:mt-8 text-2xl sm:text-[30px] font-bold text-[#0B3768]"
+              >
+                ¿EPS para mascotas?
               </p>
-              <p className="mt-4 text-base text-gris-azulado">¿EPS para mascotas?</p>
-              <p className="mt-6 leading-relaxed text-lg text-gris-azulado">
+
+              {/* Texto descriptivo de la empresa */}
+              <p
+                data-purpose="descripcion-empresa"
+                className="mt-6 sm:mt-8 text-base sm:text-lg text-[#59677F] leading-relaxed text-left max-w-[700px] mx-auto"
+              >
                 Sí. Somos una Empresa Promotora de Servicios de Salud para perros y gatos. Nuestra
                 misión es garantizar la prestación de servicios veterinarios a través de nuestros
                 planes de atención y promover los diferentes servicios que se prestan en el sector
-                veterinario del país. Sin importar su edad, raza ni preexistencias.
+                veterinario del país.
               </p>
             </div>
           </section>
 
-          {/* Sección: Conoce a la manada */}
-          <section data-section="conoce-la-manada" className="mt-16 relative">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl sm:text-4xl font-titulos font-bold text-azul-petroleo mb-6">
-                Conoce a la manada
-              </h2>
-              <p className="text-lg sm:text-xl text-gris-azulado max-w-2xl mx-auto">
-                Únete a la comunidad S.I.M. y dale a tu mascota la atención que merece.
-              </p>
-            </div>
-
-            <div
-              data-purpose="manada-tarjetas"
-              className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-10 max-w-5xl mx-auto mb-16"
-            >
+          {/* === TARJETAS DE ESTADÍSTICAS === */}
+          <section data-section="nosotros-estadisticas" aria-label="Estadísticas institucionales" className="mb-20">
+            <div data-purpose="tarjetas-contenedor" className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-[900px] mx-auto">
               {/* Tarjeta 1: Mascotas afiliadas */}
               <div
                 data-purpose="tarjeta-mascotas"
-                className="group relative p-8 sm:p-12 rounded-[24px] bg-blanco border border-verde-claro shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 hover:border-azul-petroleo"
+                className="relative p-8 sm:p-10 rounded-[25px] bg-[#FFFFFF] border border-[#91D5FF] shadow-[0_4px_18px_rgba(5,69,100,0.06)]"
               >
-                <div className="w-14 h-14 rounded-2xl bg-azul-petroleo/10 flex items-center justify-center mb-8 sm:mb-10 group-hover:bg-azul-petroleo transition-colors duration-300">
-                  <PawPrint className="w-7 h-7 text-azul-petroleo group-hover:text-white transition-colors duration-300" />
+                <div className="w-12 h-12 rounded-full bg-[#C8E9FF] flex items-center justify-center mb-6 sm:mb-8">
+                  <PawPrint className="w-6 h-6 text-[#0B3768]" />
                 </div>
-                <div className="text-4xl sm:text-5xl font-bold font-titulos text-azul-petroleo mb-3">
+                <div className="text-4xl sm:text-5xl font-titulos font-extrabold text-[#103C70] mb-3">
                   +4000
                 </div>
-                <p className="text-base sm:text-lg text-gris-azulado leading-tight">
+                <p className="text-base text-[#59677F] leading-tight text-center">
                   mascotas afiliadas
                 </p>
               </div>
@@ -67,15 +82,15 @@ export default function Nosotros() {
               {/* Tarjeta 2: Convenios estratégicos */}
               <div
                 data-purpose="tarjeta-convenios"
-                className="group relative p-8 sm:p-12 rounded-[24px] bg-blanco border border-verde-claro shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 hover:border-azul-petroleo"
+                className="relative p-8 sm:p-10 rounded-[25px] bg-[#FFFFFF] border border-[#DDF2D2] shadow-[0_4px_18px_rgba(5,69,100,0.06)]"
               >
-                <div className="w-14 h-14 rounded-2xl bg-azul-petroleo/10 flex items-center justify-center mb-8 sm:mb-10 group-hover:bg-azul-petroleo transition-colors duration-300">
-                  <Handshake className="w-7 h-7 text-azul-petroleo group-hover:text-white transition-colors duration-300" />
+                <div className="w-12 h-12 rounded-full bg-[#DDF2D2] flex items-center justify-center mb-6 sm:mb-8">
+                  <Shield className="w-6 h-6 text-[#0B3768]" />
                 </div>
-                <div className="text-4xl sm:text-5xl font-bold font-titulos text-azul-petroleo mb-3">
+                <div className="text-4xl sm:text-5xl font-titulos font-extrabold text-[#103C70] mb-3">
                   +250
                 </div>
-                <p className="text-base sm:text-lg text-gris-azulado leading-tight">
+                <p className="text-base text-[#59677F] leading-tight text-center">
                   convenios estratégicos
                 </p>
               </div>
@@ -83,49 +98,63 @@ export default function Nosotros() {
               {/* Tarjeta 3: Familias satisfechas */}
               <div
                 data-purpose="tarjeta-familias"
-                className="group relative p-8 sm:p-12 rounded-[24px] bg-blanco border border-verde-claro shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 hover:border-azul-petroleo"
+                className="relative p-8 sm:p-10 rounded-[25px] bg-[#FFFFFF] border border-[#91D5FF] shadow-[0_4px_18px_rgba(5,69,100,0.06)]"
               >
-                <div className="w-14 h-14 rounded-2xl bg-azul-petroleo/10 flex items-center justify-center mb-8 sm:mb-10 group-hover:bg-azul-petroleo transition-colors duration-300">
-                  <Users className="w-7 h-7 text-azul-petroleo group-hover:text-white transition-colors duration-300" />
+                <div className="w-12 h-12 rounded-full bg-[#C8E9FF] flex items-center justify-center mb-6 sm:mb-8">
+                  <Users className="w-6 h-6 text-[#0B3768]" />
                 </div>
-                <div className="text-4xl sm:text-5xl font-bold font-titulos text-azul-petroleo mb-3">
+                <div className="text-4xl sm:text-5xl font-titulos font-extrabold text-[#103C70] mb-3">
                   +3500
                 </div>
-                <p className="text-base sm:text-lg text-gris-azulado leading-tight">
+                <p className="text-base text-[#59677F] leading-tight text-center">
                   familias satisfechas
                 </p>
               </div>
             </div>
+          </section>
 
-            {/* Foto + contenido adicional */}
+          {/* === BLOQUE INFERIOR: MÁS QUE UN PLAN, UNA FAMILIA === */}
+          <section data-section="nosotros-manada" aria-label="Más que un plan, una familia" className="relative">
             <div
-              data-purpose="manada-foto-contenido"
-              className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center max-w-5xl mx-auto"
+              data-purpose="tarjeta-manada"
+              className="bg-[#F1F9EA] rounded-[35px] shadow-sm overflow-hidden max-w-[1200px] mx-auto"
             >
-              <div className="relative rounded-[24px] overflow-hidden shadow-lg group">
-                <img
-                  src="/assets/pages/nosotros/equipo.webp"
-                  alt="Equipo veterinario de SIM"
-                  className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <div className="absolute inset-0 bg-azul-petroleo/20 group-hover:bg-azul-petroleo/10 transition-colors duration-300" />
-              </div>
-              <div>
-                <h3 className="text-2xl sm:text-3xl font-titulos font-bold text-azul-petroleo mb-4">
-                  Más que un plan, una familia
-                </h3>
-                <p className="text-base sm:text-lg text-gris-azulado leading-relaxed mb-6">
-                  En S.I.M. trabajamos cada día para que tu mascota reciba la mejor atención
-                  veterinaria. Con más de 4000 mascotas afiliadas y una red creciente de IPS
-                  aliadas, somos la manada que cuida de los que más quieres.
-                </p>
-                <button
-                  type="button"
-                  className="inline-flex items-center gap-2 rounded-full border border-verde-corporativo bg-blanco px-6 py-3 text-sm font-semibold text-azul-petroleo hover:bg-verde-pastel transition-colors"
-                >
-                  Conoce nuestros planes
-                  <ArrowRight className="w-4 h-4" />
-                </button>
+              <div className="grid grid-cols-1 lg:grid-cols-2 items-start lg:items-center">
+                {/* Columna izquierda: fotografía de mascota */}
+                <div data-purpose="columna-foto" className="relative w-full h-[400px] lg:h-full">
+                  <img
+                    src="/assets/pages/nosotros/mascota.webp"
+                    alt="Cachorro Boston Terrier sentado mirando a la cámara"
+                    className="w-full h-full object-cover object-center"
+                    loading="lazy"
+                  />
+                </div>
+
+                {/* Columna derecha: contenido textual */}
+                <div data-purpose="columna-texto" className="p-8 sm:p-12 lg:p-16">
+                  <h2
+                    data-purpose="titulo-manada"
+                    className="text-2xl sm:text-3xl lg:text-4xl font-titulos font-extrabold text-[#103C70] leading-tight"
+                  >
+                    Más que un plan, una familia
+                  </h2>
+                  <p
+                    data-purpose="descripcion-manada"
+                    className="mt-6 sm:mt-8 text-base sm:text-lg text-[#59677F] leading-relaxed max-w-lg"
+                  >
+                    En S.I.M. trabajamos cada día para que tu mascota reciba la mejor atención
+                    veterinaria. Con más de 4000 mascotas afiliadas y una red creciente de IPS
+                    aliadas, somos la manada que cuida de los que más quieres.
+                  </p>
+                  <button
+                    type="button"
+                    data-purpose="boton-planes"
+                    className="mt-8 sm:mt-10 inline-flex items-center gap-2 rounded-full border border-[#8BC65C] bg-[#FFFFFF] px-8 py-3.5 text-base sm:text-lg font-bold text-[#0B3768] hover:bg-[#F1F9EA] transition-colors duration-200"
+                  >
+                    Conoce nuestros planes
+                    <ArrowRight className="w-5 h-5" />
+                  </button>
+                </div>
               </div>
             </div>
           </section>
