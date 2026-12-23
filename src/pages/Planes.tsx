@@ -129,7 +129,7 @@ function PlanCard({ plan, delay }: { plan: (typeof plans)[number]; delay: number
               href={PLAN_PDF[plan.id]}
               download
               aria-label={`Descargar infografía del Plan ${plan.name} en PDF`}
-              className={`group/cta mt-3 inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-full px-3 text-xs font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-petroleo focus-visible:ring-offset-2 sm:text-sm ${colors.boton}`}
+              className={`group/cta mt-3 inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-full px-5 py-2.5 text-xs font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-petroleo focus-visible:ring-offset-2 sm:text-sm ${colors.boton}`}
             >
               Descargar infografía (PDF)
               <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-1" aria-hidden="true" />
