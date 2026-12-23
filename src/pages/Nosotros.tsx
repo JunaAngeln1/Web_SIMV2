@@ -92,6 +92,16 @@ const STATS = [
 ]
 
 export default function Nosotros() {
+  const [photoIndex, setPhotoIndex] = useState(0)
+
+  // Rotación automática de fotos cada 5 segundos
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setPhotoIndex((prev) => (prev === 0 ? 1 : 0))
+    }, 5000)
+    return () => clearInterval(interval)
+  }, [])
+
   return (
     <main data-page="nosotros" className="pt-[80px] sm:pt-[96px] pb-16 sm:pb-20 bg-white">
       <Header />
@@ -183,14 +193,32 @@ export default function Nosotros() {
           <Reveal>
             <div className="bg-[#EAF6FC] rounded-[20px] overflow-hidden shadow-[0_2px_16px_rgba(0,0,0,0.05)]">
               <div className="grid grid-cols-1 lg:grid-cols-2">
-                {/* Columna izquierda: fotografía */}
-                <div className="relative h-[320px] sm:h-[400px] lg:h-auto lg:min-h-[420px]">
+                {/* Columna izquierda: fotografía rotativa */}
+                <div className="relative h-[320px] sm:h-[400px] lg:h-auto lg:min-h-[420px] overflow-hidden">
                   <img
                     src="/assets/pages/nosotros/close-up-veterinarian-taking-care-dog.webp"
                     alt="Veterinaria atendiendo a un perro"
-                    className="absolute inset-0 w-full h-full object-cover object-center"
+                    className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-1000 ${photoIndex === 0 ? 'opacity-100' : 'opacity-0'}`}
                     loading="lazy"
                   />
+                  <img
+                    src="/assets/pages/nosotros/vet-doing-routine-examination.webp"
+                    alt="Veterinaria realizando un examen de rutina"
+                    className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-1000 ${photoIndex === 1 ? 'opacity-100' : 'opacity-0'}`}
+                    loading="lazy"
+                  />
+                  {/* Indicadores */}
+                  <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+                    {[0, 1].map((i) => (
+                      <button
+                        key={i}
+                        type="button"
+                        aria-label={`Foto ${i + 1}`}
+                        onClick={() => setPhotoIndex(i)}
+                        className={`w-2.5 h-2.5 rounded-full transition-colors ${photoIndex === i ? 'bg-white' : 'bg-white/50'}`}
+                      />
+                    ))}
+                  </div>
                 </div>
 
                 {/* Columna derecha: contenido */}
