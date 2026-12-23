@@ -98,7 +98,9 @@ export default function Header() {
             <Button
               variant="primary"
               size="default"
-              href="/contacto"
+              href="https://wa.me/573022386320"
+              target="_blank"
+              rel="noreferrer"
               data-purpose="cta-afiliar"
               className="rounded-[10px]! hidden sm:inline-flex"
             >

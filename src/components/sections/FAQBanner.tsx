@@ -157,7 +157,9 @@ export default function FAQBanner() {
                 <Button
                   variant="primary"
                   size="lg"
-                  href="/contacto"
+                  href="https://wa.me/573022386320"
+                  target="_blank"
+                  rel="noreferrer"
                   data-purpose="cta-afiliarme-banner"
                   className="min-h-[44px] whitespace-nowrap px-5 sm:px-8"
                 >
