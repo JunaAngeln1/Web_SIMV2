@@ -41,9 +41,9 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     image: '/assets/pages/inicio/banner/Cuidado veterinario en clínica moderna.webp',
-    title: 'Agenda el chequeo de promoción y prevención de tu mascota',
+    title: 'Agenda el chequeo de promoción y prevención de tu mascota.',
     description:
-      'Recuerda que, siendo afiliado SIM accedes a chequeos de promoción y prevención periódicamente.',
+      'Recuerda que, siendo afiliado SIM, accedes a chequeos de promoción y prevención periódicamente.',
     customCta: {
       label: 'Agendar chequeo (WhatsApp)',
       href: 'https://wa.me/573022386320',
