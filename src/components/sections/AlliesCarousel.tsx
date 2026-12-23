@@ -20,16 +20,17 @@ interface AllyLogo {
 
 /**
  * Logotipos de aliados estratégicos.
- * Cuando tengas los archivos de logo en public/assets/allies/,
- * agrega el campo `src` a cada entrada y el componente usará <img>.
+ * Archivos en public/assets/pages/nosotros/allies/
  */
 const ALLIES: AllyLogo[] = [
-  { name: 'Royal Canin' },
-  { name: 'Purina' },
-  { name: 'Zoetis' },
-  { name: 'Boehringer Ingelheim' },
-  { name: 'VetLife' },
-  { name: 'Hills' },
+  { name: 'Animal Salud', src: '/assets/pages/nosotros/allies/Animal Salud.webp' },
+  { name: 'Animed', src: '/assets/pages/nosotros/allies/Animed.webp' },
+  { name: 'Castellpet', src: '/assets/pages/nosotros/allies/Castellpet.webp' },
+  { name: 'Neovet', src: '/assets/pages/nosotros/allies/Neovet.webp' },
+  { name: 'Pet Plans', src: '/assets/pages/nosotros/allies/pet-plans.svg' },
+  { name: 'Punto Vet', src: '/assets/pages/nosotros/allies/Punto-Vet.png' },
+  { name: 'San Rafael', src: '/assets/pages/nosotros/allies/San-rafael.webp' },
+  { name: 'Vet Pet', src: '/assets/pages/nosotros/allies/vet-pet.webp' },
 ]
 
 function AllyLogoItem({ ally }: { ally: AllyLogo }) {
