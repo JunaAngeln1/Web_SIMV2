@@ -18,6 +18,12 @@ interface HeroSlide {
   image: string
   title: string
   description: string
+  /** Botón personalizado opcional (si no se define, usa los botones por defecto) */
+  customCta?: {
+    label: string
+    href: string
+    icon?: React.ReactNode
+  }
 }
 
 const HERO_SLIDES: HeroSlide[] = [
@@ -32,6 +38,17 @@ const HERO_SLIDES: HeroSlide[] = [
     title: 'Su bienestar es nuestra prioridad.',
     description:
       'Ellos son parte de tu familia. Accede a los planes de atención veterinaria de SIM y protégelos en cada etapa de su vida.',
+  },
+  {
+    image: '/assets/pages/inicio/banner/Cuidado veterinario en clínica moderna.webp',
+    title: 'Agenda el chequeo de promoción y prevención de tu mascota',
+    description:
+      'Recuerda que, siendo afiliado SIM accedes a chequeos de promoción y prevención periódicamente.',
+    customCta: {
+      label: 'Agendar chequeo (WhatsApp)',
+      href: 'https://wa.me/573022386320',
+      icon: <MessageCircle className="w-4 h-4 mr-2" aria-hidden="true" />,
+    },
   },
 ]
 
@@ -137,26 +154,44 @@ export default function Hero() {
                     {s.description}
                   </p>
                   <div data-purpose="hero-ctas" className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                    <Button
-                      variant="primary"
-                      size="lg"
-                      href="/planes"
-                      data-purpose="cta-principal"
-                      className="w-full justify-center px-4 sm:w-auto sm:px-8"
-                    >
-                      Conoce nuestros planes{' '}
-                      <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
-                    </Button>
-                    <Button
-                      variant="secondary"
-                      size="lg"
-                      href="/contacto"
-                      data-purpose="cta-secundario"
-                      className="w-full justify-center px-4 sm:w-auto sm:px-8"
-                    >
-                      <MessageCircle className="w-4 h-4 mr-2 text-verde-corporativo" aria-hidden="true" />
-                      Habla con un asesor
-                    </Button>
+                    {s.customCta ? (
+                      <Button
+                        variant="primary"
+                        size="lg"
+                        href={s.customCta.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        data-purpose="cta-custom"
+                        className="w-full justify-center px-4 sm:w-auto sm:px-8"
+                      >
+                        {s.customCta.icon}
+                        {s.customCta.label}
+                        <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
+                      </Button>
+                    ) : (
+                      <>
+                        <Button
+                          variant="primary"
+                          size="lg"
+                          href="/planes"
+                          data-purpose="cta-principal"
+                          className="w-full justify-center px-4 sm:w-auto sm:px-8"
+                        >
+                          Conoce nuestros planes{' '}
+                          <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
+                        </Button>
+                        <Button
+                          variant="secondary"
+                          size="lg"
+                          href="/contacto"
+                          data-purpose="cta-secundario"
+                          className="w-full justify-center px-4 sm:w-auto sm:px-8"
+                        >
+                          <MessageCircle className="w-4 h-4 mr-2 text-verde-corporativo" aria-hidden="true" />
+                          Habla con un asesor
+                        </Button>
+                      </>
+                    )}
                   </div>
                 </div>
               </div>
