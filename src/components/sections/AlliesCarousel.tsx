@@ -72,9 +72,9 @@ export default function AlliesCarousel() {
     >
       <div className="mx-auto max-w-[1360px]">
         {/* Encabezado con líneas laterales */}
-        <div className="flex items-center gap-4 mb-2">
+        <div className="flex items-center gap-4 mb-2 overflow-hidden max-w-full">
           <div className="flex-1 h-px bg-[#087DB5]/30" />
-          <h2 className="text-xl sm:text-2xl font-titulos font-bold text-[#123F65] text-center whitespace-nowrap">
+          <h2 className="text-xl sm:text-2xl font-titulos font-bold text-[#123F65] text-center">
             Nuestros aliados estratégicos
           </h2>
           <div className="flex-1 h-px bg-[#087DB5]/30" />
