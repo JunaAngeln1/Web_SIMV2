@@ -9,7 +9,7 @@
  * "Habla con un asesor".
  */
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowRight, MessageCircle, Pause, Play } from 'lucide-react'
+import { ArrowRight, Pause, Play } from 'lucide-react'
 import Button from '@/components/ui/Button'
 
 const SLIDE_INTERVAL_MS = 5000
@@ -47,7 +47,7 @@ const HERO_SLIDES: HeroSlide[] = [
     customCta: {
       label: 'Agendar chequeo (WhatsApp)',
       href: 'https://wa.me/573022386320',
-      icon: <MessageCircle className="w-4 h-4 mr-2" aria-hidden="true" />,
+      icon: <i className="fa-brands fa-whatsapp" aria-hidden="true" />,
     },
   },
 ]
@@ -190,7 +190,7 @@ export default function Hero() {
                           data-purpose="cta-secundario"
                           className="w-full justify-center px-4 sm:w-auto sm:px-8"
                         >
-                          <MessageCircle className="w-4 h-4 mr-2 text-verde-corporativo" aria-hidden="true" />
+                          <i className="fa-brands fa-whatsapp text-verde-corporativo" aria-hidden="true" />
                           Habla con un asesor
                         </Button>
                       </>
