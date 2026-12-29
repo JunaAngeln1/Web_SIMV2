@@ -28,6 +28,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: hidden;
   font-family: var(--font-sans);
   font-size: 1rem; /* 16px - texto normal según guía */
   line-height: 1.6;

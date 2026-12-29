@@ -111,11 +111,11 @@ export default function AlliesCarousel() {
 
           {/* Pista animada */}
           <div
-            className="overflow-hidden px-6 sm:px-12 py-4 sm:py-5 min-h-[50px] sm:min-h-[60px]"
+            className="overflow-hidden px-6 sm:px-12 py-4 sm:py-5 min-h-[50px] sm:min-h-[60px] max-w-full"
           >
             <div
               ref={trackRef}
-              className="flex items-center gap-0"
+              className="flex items-center gap-0 overflow-x-hidden"
               style={{
                 width: 'max-content',
                 animation: paused ? 'none' : 'scroll-left 30s linear infinite',
