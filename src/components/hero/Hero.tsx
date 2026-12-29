@@ -97,7 +97,7 @@ export default function Hero() {
         {/* Contenedor del carrusel de banners (ancho completo de pantalla) */}
         <div
           data-purpose="hero-carousel"
-          className="relative h-[560px] w-full max-w-full overflow-hidden sm:h-[580px] lg:h-[640px]"
+          className="relative h-[440px] w-full max-w-full overflow-hidden sm:h-[560px] lg:h-[640px]"
           onMouseEnter={() => (hoverPausedRef.current = true)}
           onMouseLeave={() => (hoverPausedRef.current = false)}
         >
@@ -140,7 +140,7 @@ export default function Hero() {
 
             {/* Contenido: texto y botones (sobre el lado claro del overlay) */}
             <div className="page-gutter relative w-full z-20">
-              <div className="mx-auto grid h-full max-w-[1360px] items-center gap-10 py-16 sm:gap-12 sm:py-20 lg:grid-cols-2 lg:gap-16">
+              <div className="mx-auto grid h-full max-w-[1360px] items-center gap-6 py-12 sm:gap-10 sm:py-16 lg:gap-10 lg:py-20 lg:grid-cols-2 lg:gap-16">
                 <div data-purpose="hero-text" className="relative">
                   <h1
                     data-purpose="hero-title"
