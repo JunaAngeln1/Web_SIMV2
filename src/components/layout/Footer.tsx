@@ -70,7 +70,7 @@ export default function Footer() {
 
           {/* Columna 2: SIM */}
           <nav data-purpose="footer-sim" aria-label="SIM" className="relative min-w-0 xl:px-5">
-            <h2 className="mb-2 text-xs font-bold leading-none text-white">SIM</h2>
+            <h2 className="mb-2 text-xs font-bold leading-none !text-white">SIM</h2>
             <ul className="space-y-1">
               {SIM_LINKS.map((item) => (
                 <li key={item.to}>
@@ -83,7 +83,7 @@ export default function Footer() {
 
           {/* Columna 3: Ayuda */}
           <nav data-purpose="footer-ayuda" aria-label="Ayuda" className="relative min-w-0 xl:px-5">
-            <h2 className="mb-2 text-xs font-bold leading-none text-white">Ayuda</h2>
+            <h2 className="mb-2 text-xs font-bold leading-none !text-white">Ayuda</h2>
             <ul className="space-y-1">
               {HELP_LINKS.map((item) => (
                 <li key={item.to}>
@@ -96,7 +96,7 @@ export default function Footer() {
 
           {/* Columna 4: Canales oficiales de contacto */}
           <div data-purpose="footer-contacto" className="relative min-w-0 xl:px-5">
-            <h2 className="mb-2 text-xs font-bold leading-none text-white">Contáctanos</h2>
+            <h2 className="mb-2 text-xs font-bold leading-none !text-white">Contáctanos</h2>
             <ul className="space-y-1">
               {CONTACT_CHANNELS.map(({ label, value, href, Icon }) => (
                 <li key={label} className="flex min-w-0 items-start gap-2 text-[11px] leading-tight text-white/90">
@@ -113,7 +113,7 @@ export default function Footer() {
 
           {/* Columna 5: perfiles sociales oficiales */}
           <div data-purpose="footer-social" className="min-w-0 xl:pl-5">
-            <h2 className="mb-2 text-xs font-bold leading-none text-white">Síguenos</h2>
+            <h2 className="mb-2 text-xs font-bold leading-none !text-white">Síguenos</h2>
             <div className="flex items-center gap-3">
               <a
                 href="https://www.instagram.com/serviciosintegralesmascotas/"
