@@ -17,7 +17,7 @@ interface AllyLogo {
 }
 
 const ALLIES: AllyLogo[] = [
-  { name: 'Animal Salud', src: '/assets/pages/nosotros/allies/Animal Salud.webp' },
+  { name: 'Animal Salud', src: '/assets/pages/nosotros/allies/animal-salud.webp' },
   { name: 'Animed', src: '/assets/pages/nosotros/allies/Animed.webp' },
   { name: 'Castellpet', src: '/assets/pages/nosotros/allies/Castellpet.webp' },
   { name: 'Neovet', src: '/assets/pages/nosotros/allies/Neovet.webp' },
