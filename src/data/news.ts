@@ -70,7 +70,7 @@ export const news: NewsItem[] = [
       'Como parte de nuestro compromiso con el acceso a la salud animal, SIM ha firmado nuevos acuerdos con clínicas veterinarias en varias regiones del país, ampliando la red de atención disponible para nuestros afiliados.\n\n¿Qué incluye esta ampliación?\n- Más de 50 nuevos centros veterinarios aliados.\n- Cobertura de consultas de control y urgencias en ciudades adicionales.\n- Descuentos exclusivos en exámenes de laboratorio e imágenes.\n- Acceso prioritario a campañas de vacunación y desparasitación.\n\nEsta expansión forma parte del plan de crecimiento de SIM para acercar los servicios veterinarios a más familias, sin importar su ubicación geográfica.\n\nPuedes consultar la lista completa de clínicas aliadas en el área de afiliados de nuestra página web o solicitarla a través de nuestra línea de atención al cliente.',
     date: 'Diciembre 2025',
     readTime: '2 min de lectura',
-    image: '/assets/pages/noticias/Bienestar-primaveral-para-mascotas.webp',
+    image: '/assets/pages/noticias/Nuevos-beneficios-en-clínicas-veterinarias.webp',
     slug: 'nuevos-beneficios-clinicas-aliadas',
   },
 ]
