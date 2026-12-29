@@ -33,8 +33,8 @@ function AllyLogoItem({ ally }: { ally: AllyLogo }) {
       <img
         src={ally.src}
         alt={ally.name}
-        className="h-8 sm:h-10 w-auto object-contain"
-        loading="lazy"
+        className="h-8 sm:h-10 min-w-[60px] sm:min-w-[80px] object-contain"
+        loading="eager"
         draggable={false}
       />
     )
@@ -109,7 +109,9 @@ export default function AlliesCarousel() {
         </button>
 
         {/* Pista animada */}
-        <div className="overflow-hidden px-12 py-5">
+        <div
+          className="overflow-hidden px-12 py-5 min-h-[80px] sm:min-h-[100px]"
+        >
           <div
             ref={trackRef}
             className="flex items-center gap-0"
