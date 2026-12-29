@@ -70,65 +70,67 @@ export default function AlliesCarousel() {
       aria-label="Nuestros aliados estratégicos"
       className="py-12 sm:py-16"
     >
-      {/* Encabezado con líneas laterales */}
-      <div className="flex items-center gap-4 mb-2">
-        <div className="flex-1 h-px bg-[#087DB5]/30" />
-        <h2 className="text-xl sm:text-2xl font-titulos font-bold text-[#123F65] text-center whitespace-nowrap">
-          Nuestros aliados estratégicos
-        </h2>
-        <div className="flex-1 h-px bg-[#087DB5]/30" />
-      </div>
-      <p className="text-center text-sm sm:text-base text-[#687786] mb-8">
-        Trabajamos junto a quienes comparten nuestro compromiso.
-      </p>
+      <div className="mx-auto max-w-[1360px]">
+        {/* Encabezado con líneas laterales */}
+        <div className="flex items-center gap-4 mb-2">
+          <div className="flex-1 h-px bg-[#087DB5]/30" />
+          <h2 className="text-xl sm:text-2xl font-titulos font-bold text-[#123F65] text-center whitespace-nowrap">
+            Nuestros aliados estratégicos
+          </h2>
+          <div className="flex-1 h-px bg-[#087DB5]/30" />
+        </div>
+        <p className="text-center text-sm sm:text-base text-[#687786] mb-8">
+          Trabajamos junto a quienes comparten nuestro compromiso.
+        </p>
 
-      {/* Contenedor del carrusel */}
-      <div
-        className="relative bg-white rounded-[16px] shadow-[0_2px_12px_rgba(0,0,0,0.06)] border border-[#EAF6FC] overflow-hidden"
-        onMouseEnter={() => setPaused(true)}
-        onMouseLeave={() => setPaused(false)}
-      >
-        {/* Flecha izquierda */}
-        <button
-          type="button"
-          aria-label="Desplazar hacia la izquierda"
-          onClick={() => scrollBy(-1)}
-          className="absolute left-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white border border-[#EAF6FC] shadow-sm flex items-center justify-center text-[#087DB5] hover:bg-[#EAF6FC] transition-colors"
-        >
-          <ChevronLeft className="w-5 h-5" />
-        </button>
-
-        {/* Flecha derecha */}
-        <button
-          type="button"
-          aria-label="Desplazar hacia la derecha"
-          onClick={() => scrollBy(1)}
-          className="absolute right-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white border border-[#EAF6FC] shadow-sm flex items-center justify-center text-[#087DB5] hover:bg-[#EAF6FC] transition-colors"
-        >
-          <ChevronRight className="w-5 h-5" />
-        </button>
-
-        {/* Pista animada */}
+        {/* Contenedor del carrusel */}
         <div
-          className="overflow-hidden px-12 py-5 min-h-[60px] sm:min-h-[80px]"
+          className="relative bg-white rounded-[16px] shadow-[0_2px_12px_rgba(0,0,0,0.06)] border border-[#EAF6FC] overflow-hidden"
+          onMouseEnter={() => setPaused(true)}
+          onMouseLeave={() => setPaused(false)}
         >
-          <div
-            ref={trackRef}
-            className="flex items-center gap-0"
-            style={{
-              width: 'max-content',
-              animation: paused ? 'none' : 'scroll-left 30s linear infinite',
-            }}
+          {/* Flecha izquierda */}
+          <button
+            type="button"
+            aria-label="Desplazar hacia la izquierda"
+            onClick={() => scrollBy(-1)}
+            className="absolute left-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white border border-[#EAF6FC] shadow-sm flex items-center justify-center text-[#087DB5] hover:bg-[#EAF6FC] transition-colors"
           >
-            {doubledAllies.map((ally, index) => (
-              <div
-                key={`${ally.name}-${index}`}
-                className="flex items-center shrink-0 px-6 sm:px-8"
-              >
-                <AllyLogoItem ally={ally} />
-                <div className="w-px h-8 bg-[#087DB5]/15 ml-6 sm:ml-8" />
-              </div>
-            ))}
+            <ChevronLeft className="w-5 h-5" />
+          </button>
+
+          {/* Flecha derecha */}
+          <button
+            type="button"
+            aria-label="Desplazar hacia la derecha"
+            onClick={() => scrollBy(1)}
+            className="absolute right-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white border border-[#EAF6FC] shadow-sm flex items-center justify-center text-[#087DB5] hover:bg-[#EAF6FC] transition-colors"
+          >
+            <ChevronRight className="w-5 h-5" />
+          </button>
+
+          {/* Pista animada */}
+          <div
+            className="overflow-hidden px-12 py-5 min-h-[60px] sm:min-h-[80px]"
+          >
+            <div
+              ref={trackRef}
+              className="flex items-center gap-0"
+              style={{
+                width: 'max-content',
+                animation: paused ? 'none' : 'scroll-left 30s linear infinite',
+              }}
+            >
+              {doubledAllies.map((ally, index) => (
+                <div
+                  key={`${ally.name}-${index}`}
+                  className="flex items-center shrink-0 px-6 sm:px-8"
+                >
+                  <AllyLogoItem ally={ally} />
+                  <div className="w-px h-8 bg-[#087DB5]/15 ml-6 sm:ml-8" />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>
