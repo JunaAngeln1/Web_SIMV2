@@ -93,13 +93,14 @@ export default function Hero() {
       aria-label="Banners principales"
       className="relative w-full overflow-hidden bg-blanco"
     >
-      {/* Contenedor del carrusel de banners (ancho completo de pantalla) */}
-      <div
-        data-purpose="hero-carousel"
-        className="relative h-[560px] w-full max-w-full overflow-hidden sm:h-[580px] lg:h-[640px]"
-        onMouseEnter={() => (hoverPausedRef.current = true)}
-        onMouseLeave={() => (hoverPausedRef.current = false)}
-      >
+      <div className="mx-auto max-w-[1360px]">
+        {/* Contenedor del carrusel de banners (ancho completo de pantalla) */}
+        <div
+          data-purpose="hero-carousel"
+          className="relative h-[560px] w-full max-w-full overflow-hidden sm:h-[580px] lg:h-[640px]"
+          onMouseEnter={() => (hoverPausedRef.current = true)}
+          onMouseLeave={() => (hoverPausedRef.current = false)}
+        >
         {/* Slides de banner */}
         {HERO_SLIDES.map((s, index) => (
           <div
@@ -267,6 +268,7 @@ export default function Hero() {
           ))}
         </div>
       </div>
+    </div>
     </section>
   )
 }
