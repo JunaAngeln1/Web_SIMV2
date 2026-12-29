@@ -4,6 +4,7 @@ import Benefits from '@/components/sections/Benefits'
 import PlansSummary from '@/components/sections/PlansSummary'
 import PetManager from '@/components/sections/PetManager'
 import Allies from '@/components/sections/Allies'
+import AlliesCarousel from '@/components/sections/AlliesCarousel'
 import WhyChooseUs from '@/components/sections/WhyChooseUs'
 import FAQBanner from '@/components/sections/FAQBanner'
 
@@ -27,6 +28,9 @@ export default function Inicio() {
 
       {/* 6. Red de atención */}
       <Allies />
+
+      {/* 6b. Aliados estratégicos (logos) */}
+      <AlliesCarousel />
 
       {/* 7. ¿Por qué elegir SIM? */}
       <WhyChooseUs />
