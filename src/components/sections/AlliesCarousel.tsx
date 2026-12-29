@@ -110,7 +110,7 @@ export default function AlliesCarousel() {
 
         {/* Pista animada */}
         <div
-          className="overflow-hidden px-12 py-5 min-h-[80px] sm:min-h-[100px]"
+          className="overflow-hidden px-12 py-5 min-h-[60px] sm:min-h-[80px]"
         >
           <div
             ref={trackRef}
