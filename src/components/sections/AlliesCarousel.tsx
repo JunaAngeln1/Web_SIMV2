@@ -72,12 +72,12 @@ export default function AlliesCarousel() {
     >
       <div className="mx-auto max-w-[1360px]">
         {/* Encabezado con líneas laterales */}
-        <div className="flex items-center gap-4 mb-2 overflow-hidden max-w-full">
-          <div className="flex-1 h-px bg-[#087DB5]/30" />
+        <div className="flex flex-col items-center gap-2 mb-2 overflow-hidden max-w-full">
+          <div className="hidden sm:flex flex-1 h-px bg-[#087DB5]/30" />
           <h2 className="text-xl sm:text-2xl font-titulos font-bold text-[#123F65] text-center">
             Nuestros aliados estratégicos
           </h2>
-          <div className="flex-1 h-px bg-[#087DB5]/30" />
+          <div className="hidden sm:flex flex-1 h-px bg-[#087DB5]/30" />
         </div>
         <p className="text-center text-sm sm:text-base text-[#687786] mb-8">
           Trabajamos junto a quienes comparten nuestro compromiso.
