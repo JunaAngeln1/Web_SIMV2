@@ -45,7 +45,7 @@ const HERO_SLIDES: HeroSlide[] = [
     description:
       'Recuerda que, siendo afiliado SIM, accedes a chequeos de promoción y prevención periódicamente.',
     customCta: {
-      label: 'Agendar chequeo (WhatsApp)',
+      label: 'Agendar chequeo',
       href: 'https://wa.me/573022386320',
       icon: <i className="fa-brands fa-whatsapp" aria-hidden="true" />,
     },
