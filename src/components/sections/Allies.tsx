@@ -3,6 +3,7 @@
  * Colombia, características de la red y fotografía veterinaria pendiente.
  */
 import { ArrowRight, Building2, MapPin, Stethoscope } from 'lucide-react'
+import { Link } from 'react-router-dom'
 
 const CARACTERISTICAS_RED = [
   { label: 'IPS veterinarias aliadas', Icon: Building2 },
@@ -34,7 +35,7 @@ export default function Allies() {
         data-purpose="red-atencion-content"
         className="mx-auto grid max-w-[1360px] items-center gap-4 sm:gap-5 md:min-h-[160px] md:grid-cols-[30%_17%_22%_31%] md:gap-0"
       >
-        {/* Zona 1: texto y botón pendiente de destino. */}
+        {/* Zona 1: texto y botón de navegación a cobertura. */}
         <div data-purpose="red-texto" className="py-2 md:pr-6">
           <h2 className="font-titulos text-[23px] font-bold leading-tight text-azul-petroleo sm:text-[25px]">
             Nuestra red de atención
@@ -43,16 +44,14 @@ export default function Allies() {
             Contamos con IPS veterinarias aliadas en las principales ciudades del país, entre ellas
             Bogotá, Cali, Medellín, Manizales, Armenia, Valledupar, Barranquilla e Ibagué.
           </p>
-          <button
-            type="button"
-            aria-disabled="true"
-            data-pending="true"
+          <Link
+            to="/cobertura"
             data-purpose="cta-red-atencion-pendiente"
             className="mt-3 inline-flex min-h-[36px] items-center justify-center gap-2 rounded-full border-[1.5px] border-verde-corporativo bg-blanco px-4 text-xs font-semibold text-azul-petroleo transition-colors hover:bg-verde-pastel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-corporativo focus-visible:ring-offset-2 sm:text-[13px]"
           >
             Encuentra tu centro de atención
             <ArrowRight className="h-4 w-4 shrink-0 text-verde-corporativo" aria-hidden="true" />
-          </button>
+          </Link>
         </div>
 
         {/* Zona 2: mapa real con límites departamentales, fuente y licencia documentadas. */}

@@ -183,7 +183,9 @@ export default function Hero() {
                         <Button
                           variant="secondary"
                           size="lg"
-                          href="/contacto"
+                          href="https://wa.me/573022386320"
+                          target="_blank"
+                          rel="noreferrer"
                           data-purpose="cta-secundario"
                           className="w-full justify-center px-4 sm:w-auto sm:px-8"
                         >

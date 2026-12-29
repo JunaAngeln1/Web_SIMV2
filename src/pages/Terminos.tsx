@@ -10,7 +10,7 @@ const planDocuments = [
   { label: 'Contrato completo Plan Élite', id: 'elite', href: '/assets/pages/planes/documentos/contrato-elite.pdf' },
   { label: 'Contrato completo Plan Plus', id: 'plus', href: '/assets/pages/planes/documentos/contrato-plus.pdf' },
   { label: 'Contrato completo Plan Premium', id: 'premium', href: '/assets/pages/planes/documentos/contrato-premium.pdf' },
-  { label: 'Anexo POS vigente', id: 'pos' },
+
 ]
 
 type NavGroup = { id: string; title: string; items: { id: string; title: string }[] }
@@ -163,7 +163,7 @@ function DocumentLibrary() {
         <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-white text-azul-petroleo shadow-sm"><FileText size={20} aria-hidden="true" /></span>
         <div>
           <h2 id="documents-title" className="mb-1 font-titulos text-lg font-bold text-azul-petroleo">Contratos y documentos</h2>
-          <p className="mb-0 text-sm leading-relaxed text-gris-azulado">Consulta o descarga los contratos originales. El Anexo POS se habilitará cuando se proporcione su versión vigente.</p>
+          <p className="mb-0 text-sm leading-relaxed text-gris-azulado">Consulta o descarga los contratos originales. Para el Anexo POS vigente, escríbenos por <a href="https://wa.me/573022386320" target="_blank" rel="noopener noreferrer" className="font-semibold text-azul-petroleo underline">WhatsApp</a>.</p>
         </div>
       </div>
       <ul className="grid gap-2 sm:grid-cols-2">

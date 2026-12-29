@@ -111,16 +111,39 @@ export default function Footer() {
             <span className="absolute -right-px top-1/2 hidden h-[70px] w-px -translate-y-1/2 bg-white/25 xl:block" aria-hidden="true" />
           </div>
 
-          {/* Columna 5: perfiles sociales oficiales pendientes */}
+          {/* Columna 5: perfiles sociales oficiales */}
           <div data-purpose="footer-social" className="min-w-0 xl:pl-5">
             <h2 className="mb-2 text-xs font-bold leading-none">Síguenos</h2>
             <div className="flex items-center gap-3">
-              <span data-pending="true" aria-label="Instagram oficial pendiente de SIM" title="Instagram pendiente de SIM" className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/35 text-white/70">
+              <a
+                href="https://www.instagram.com/serviciosintegralesmascotas/"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/35 text-white/70 hover:text-white hover:border-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-2"
+                aria-label="Instagram oficial de SIM"
+              >
                 <Camera className="h-4 w-4" aria-hidden="true" />
-              </span>
-              <span data-pending="true" aria-label="TikTok oficial pendiente de SIM" title="TikTok pendiente de SIM" className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/35 text-white/70">
+              </a>
+              <a
+                href="https://www.tiktok.com/@epsparamascotassim"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/35 text-white/70 hover:text-white hover:border-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-2"
+                aria-label="TikTok oficial de SIM"
+              >
                 <Music2 className="h-4 w-4" aria-hidden="true" />
-              </span>
+              </a>
+              <a
+                href="https://www.facebook.com/p/Servicios-Integrales-para-Mascotas-100041554643265/"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/35 text-white/70 hover:text-white hover:border-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-2"
+                aria-label="Facebook oficial de SIM"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.04C6.5 2.04 2 6.53 2 12.06c0 5.22 4.13 9.36 9.26 9.88h-1.13v-3.1h3.12v-3.3c0-1.17.23-1.92 1.36-1.92 1.06 0 1.48 0.49 1.48 1.4v2.7h2.98c-0.12 3.19-1.42 4.76-3.42 4.76-2.16 0-3.28-1.42-3.28-3.57v-2.7c0-1.58 0.81-2.35 2.12-2.35 1.45 0 2.04 0.29 2.34 0.67v3.3h-3.33c-1 0-1.39 0.61-1.39 1.44v1.7h-2.98v-5.8c0-2.09 1.03-3.72 3.24-3.72 1.08 0 2.16 0.25 2.16 0.25v3.6l-1.11 2.06h-1.05c-1.25 0-2.02 0.54-2.02 1.67 0 1.11 0.76 1.78 2.02 1.78h1.9v2.2H12c-5.13-0.52-9.26-4.66-9.26-9.88 0-5.53 4.5-10.02 10-10.02"/>
+                </svg>
+              </a>
             </div>
           </div>
         </div>
