@@ -33,7 +33,7 @@ function AllyLogoItem({ ally }: { ally: AllyLogo }) {
       <img
         src={ally.src}
         alt={ally.name}
-        className="h-6 sm:h-8 min-w-[50px] sm:min-w-[70px] object-contain"
+        className="h-6 sm:h-8 lg:h-10 min-w-[50px] sm:min-w-[70px] lg:min-w-[100px] object-contain"
         loading="eager"
         draggable={false}
       />
@@ -111,7 +111,7 @@ export default function AlliesCarousel() {
 
           {/* Pista animada */}
           <div
-            className="overflow-hidden px-6 sm:px-12 py-4 sm:py-5 min-h-[50px] sm:min-h-[60px] max-w-full"
+            className="overflow-hidden px-6 sm:px-12 lg:px-16 py-4 sm:py-5 lg:py-6 min-h-[50px] sm:min-h-[60px] lg:min-h-[90px] max-w-full"
           >
             <div
               ref={trackRef}
@@ -124,10 +124,10 @@ export default function AlliesCarousel() {
               {doubledAllies.map((ally, index) => (
                 <div
                   key={`${ally.name}-${index}`}
-                  className="flex items-center shrink-0 px-4 sm:px-6"
+                  className="flex items-center shrink-0 px-4 sm:px-6 lg:px-8"
                 >
                   <AllyLogoItem ally={ally} />
-                  <div className="w-px h-8 bg-[#087DB5]/15 ml-4 sm:ml-6" />
+                  <div className="w-px h-8 bg-[#087DB5]/15 ml-4 sm:ml-6 lg:ml-8" />
                 </div>
               ))}
             </div>
